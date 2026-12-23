@@ -1,0 +1,59 @@
+# ============================================================
+# .gitignore du projet Convention Claire
+# Ce fichier liste ce que Git doit IGNORER (ne jamais envoyer sur GitHub).
+# ============================================================
+
+# --- Secrets : mots de passe, clés, jetons. Jamais sur GitHub ! ---
+.env
+.env.*
+!.env.example
+
+# --- Données : trop lourdes, et on peut les re-télécharger (base KALI) ---
+data/
+*.tar.gz
+*.tgz
+*.zip
+*.gz
+*.xml
+*.csv
+*.parquet
+*.jsonl
+
+# --- Bases de données locales et sauvegardes ---
+*.sql.gz
+*.dump
+pgdata/
+
+# --- Modèles d'IA téléchargés (plusieurs Go) ---
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# --- Environnement virtuel Python (les bibliothèques installées) ---
+.venv/
+venv/
+env/
+
+# --- Fichiers temporaires créés par Python ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# --- Fichiers temporaires de Gradio ---
+.gradio/
+flagged/
+
+# --- Journaux ---
+*.log
+logs/
+
+# --- Fichiers créés par Windows, macOS et les éditeurs ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
