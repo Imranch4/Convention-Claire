@@ -57,3 +57,6 @@ Desktop.ini
 .DS_Store
 .vscode/
 .idea/
+
+# --- Verrou du script de création des tâches GitHub ---
+outils/.creation_en_cours
