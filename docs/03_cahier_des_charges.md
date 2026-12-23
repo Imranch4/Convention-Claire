@@ -111,8 +111,8 @@ après les premières mesures de l'étape 9, en expliquant pourquoi.
 
 ## 5. Ce qu'il reste à vérifier
 
-- **Le format du lien Légifrance** (`https://www.legifrance.gouv.fr/conv_coll/id/<identifiant>`) :
-  à vérifier à la main dans un navigateur, car Légifrance bloque les programmes.
+- ~~Le format du lien Légifrance~~ : **vérifié** à la main le 23/12/2026
+  (`https://www.legifrance.gouv.fr/conv_coll/id/<identifiant>`).
 - **La démo en ligne avec Ollama** : un modèle local ne tourne pas sur un hébergement
   gratuit classique. Ce point pèsera dans le choix du modèle à l'étape 4.
 
