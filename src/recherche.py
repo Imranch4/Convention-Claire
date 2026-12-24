@@ -25,6 +25,10 @@ from config import connexion, vecteurs  # noqa: E402
 TYPES = ("mots_cles", "sens", "hybride")
 CANDIDATS = 50  # morceaux lus dans chaque recherche avant de regrouper par article
 K_RRF = 60  # constante habituelle de la Reciprocal Rank Fusion
+# Rubriques du conteneur cherchées. Exclues en V1 : « salaires » (20 grilles de 2001
+# à 2025 toutes marquées en vigueur, décision de l'étape 8) et « extensions »
+# (arrêtés administratifs, sans règle pour les salariés).
+CATEGORIES_CHERCHEES = ["base", "attache"]
 
 
 @dataclass
@@ -83,10 +87,11 @@ def recherche_mots_cles(cur, question: str, nb: int = 5) -> list[Resultat]:
         SELECT {COLONNES}, ts_rank_cd(m.mots_cles, q.requete, 1) AS score
         FROM morceaux m JOIN articles a ON a.id = m.article_id, q
         WHERE q.requete IS NOT NULL AND m.mots_cles @@ q.requete
+          AND a.categorie = ANY(%s)
         ORDER BY score DESC
         LIMIT %s
         """,
-        (question, CANDIDATS),
+        (question, CATEGORIES_CHERCHEES, CANDIDATS),
     )
     return _par_article(cur.fetchall(), nb)
 
@@ -100,10 +105,11 @@ def recherche_sens(cur, question: str, nb: int = 5, vecteur: list[float] | None 
         f"""
         SELECT {COLONNES}, 1 - (m.vecteur <=> %s::vector) AS score
         FROM morceaux m JOIN articles a ON a.id = m.article_id
+        WHERE a.categorie = ANY(%s)
         ORDER BY m.vecteur <=> %s::vector
         LIMIT %s
         """,
-        (v, v, CANDIDATS),
+        (v, CATEGORIES_CHERCHEES, v, CANDIDATS),
     )
     return _par_article(cur.fetchall(), nb)
 

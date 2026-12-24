@@ -24,7 +24,7 @@ from dotenv import load_dotenv
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from nettoyage import (Article, chemin_sections, decouper, en_tete, lire_article,  # noqa: E402
-                       lire_sections, lire_texte, raison_exclusion)
+                       lire_categories, lire_sections, lire_texte, raison_exclusion)
 
 RACINE = Path(__file__).resolve().parent.parent
 TAILLE_MAX_MORCEAU = 3000  # caractères
@@ -39,6 +39,9 @@ def preparer(idcc: str, aujourdhui: date) -> tuple[list[Article], Counter, dict]
 
     textes = {t.id: t for t in map(lire_texte, (dossier / "texte" / "version").rglob("*.xml"))}
     article_vers_section, sections = lire_sections(dossier / "section_ta")
+    categories = {}
+    for chemin_conteneur in (dossier / "conteneur").rglob("*.xml"):
+        categories.update(lire_categories(chemin_conteneur))
 
     gardes, exclusions = [], Counter()
     for chemin in sorted((dossier / "article").rglob("*.xml")):
@@ -51,6 +54,7 @@ def preparer(idcc: str, aujourdhui: date) -> tuple[list[Article], Counter, dict]
         article.texte_titre = texte.titre
         article.texte_nature = texte.nature
         article.sections = chemin_sections(article.id, article_vers_section, sections)
+        article.categorie = categories.get(article.texte_id, "autre")
         gardes.append(article)
 
     source = json.loads((dossier / "source.json").read_text(encoding="utf-8"))
@@ -80,6 +84,7 @@ def afficher_bilan(gardes: list[Article], exclusions: Counter, source: dict) -> 
     print(f"Étendus : {sum(1 for a in gardes if a.etendu is True)} | non étendus : "
           f"{sum(1 for a in gardes if a.etendu is False)} | inconnu ou sans objet : "
           f"{sum(1 for a in gardes if a.etendu is None)}")
+    print("Catégories :", dict(Counter(a.categorie for a in gardes).most_common()))
     print(f"Avec une date de fin prévue : {sum(1 for a in gardes if a.date_fin.year < 2999)}")
     print(f"Articles sans numéro : {sum(1 for a in gardes if not a.num)}")
     print(f"Articles sans chemin de sections : {sum(1 for a in gardes if not a.sections)}")
@@ -117,10 +122,10 @@ def charger(idcc: str, gardes: list[Article], source: dict) -> None:
         cur.execute("DELETE FROM source WHERE idcc = %s", (idcc,))
         cur.executemany(
             """INSERT INTO articles (id, idcc, num, titre, texte_id, texte_titre, texte_nature,
-                   sections, etat, etendu, date_debut, date_fin, url, contenu)
-               VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)""",
+                   sections, categorie, etat, etendu, date_debut, date_fin, url, contenu)
+               VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)""",
             [(a.id, idcc, a.num, a.titre, a.texte_id, a.texte_titre, a.texte_nature, a.sections,
-              a.etat, a.etendu, a.date_debut, a.date_fin, a.url, a.contenu) for a in gardes],
+              a.categorie, a.etat, a.etendu, a.date_debut, a.date_fin, a.url, a.contenu) for a in gardes],
         )
         cur.executemany(
             "INSERT INTO morceaux (article_id, ordre, texte, vecteur) VALUES (%s, %s, %s, %s::vector)",

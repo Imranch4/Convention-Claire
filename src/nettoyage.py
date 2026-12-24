@@ -118,6 +118,7 @@ class Article:
     texte_titre: str = ""
     texte_nature: str = ""
     sections: str = ""
+    categorie: str = ""  # base, attache, salaires, extensions
 
     @property
     def etendu(self) -> bool | None:
@@ -169,6 +170,28 @@ def lire_sections(dossier_sections: Path) -> tuple[dict[str, str], dict[str, tup
             parents[lien.get("id")] = id_section
     sections = {s: (titre, parents.get(s)) for s, titre in titres.items()}
     return article_vers_section, sections
+
+
+CATEGORIES = {
+    "Texte de base": "base",
+    "Textes Attachés": "attache",
+    "Textes Salaires": "salaires",
+    "Textes Extensions": "extensions",
+}
+
+
+def lire_categories(chemin_conteneur: Path) -> dict[str, str]:
+    """
+    Le conteneur range ses textes en 4 rubriques. Renvoie : identifiant de texte -> catégorie
+    (base, attache, salaires, extensions).
+    """
+    racine = ET.parse(chemin_conteneur).getroot()
+    categories = {}
+    for rubrique in racine.iter("TM"):
+        categorie = CATEGORIES.get((rubrique.findtext("TITRE_TM") or "").strip(), "autre")
+        for lien in rubrique.findall("LIEN_TXT"):
+            categories[lien.get("idtxt")] = categorie
+    return categories
 
 
 def chemin_sections(id_article: str, article_vers_section: dict, sections: dict) -> str:

@@ -23,6 +23,7 @@ CREATE TABLE articles (
     texte_titre   TEXT NOT NULL,             -- ex. « Accord du 15 novembre 2007 relatif au portage salarial »
     texte_nature  TEXT,                      -- Accord, Avenant, Convention collective nationale…
     sections      TEXT,                      -- chemin des titres : « Titre Ier > Chapitre 2 »
+    categorie     TEXT NOT NULL,             -- base, attache, salaires, extensions (rubrique du conteneur)
     etat          TEXT NOT NULL,             -- VIGUEUR_ETEN, VIGUEUR_NON_ETEN, VIGUEUR, ou ABROGE (abrogation prévue)
     etendu        BOOLEAN,                   -- TRUE étendu, FALSE non étendu, NULL inconnu ou sans objet
     date_debut    DATE NOT NULL,
