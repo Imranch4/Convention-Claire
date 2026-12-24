@@ -1,0 +1,17 @@
+# Ce qui ne doit jamais entrer dans l'image Docker
+.env
+.env.*
+.git
+.github
+.venv
+__pycache__
+.pytest_cache
+data
+pgdata
+evaluation
+docs
+tests
+outils
+*.tar.gz
+*.xml
+deploiement

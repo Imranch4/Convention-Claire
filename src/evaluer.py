@@ -27,6 +27,7 @@ Utilisation :
 from __future__ import annotations
 
 import argparse
+import contextlib
 import json
 import os
 import re
@@ -120,7 +121,11 @@ def evaluer_recherche(questions: list[dict], non_verifiees: bool) -> dict:
 
     avec_reponse = [q for q in questions if q["attendu"] == "reponse"]
     lignes = []
-    with connexion() as cnx, cnx.cursor() as cur:
+    # Version de la démo en ligne (fichiers, sans base) : résultats dans un autre fichier
+    memoire = recherche.recherche_memoire.actif()
+    fichier = RESULTATS / ("recherche_memoire.json" if memoire else "recherche.json")
+    with (contextlib.nullcontext() if memoire else connexion()) as cnx, \
+            (contextlib.nullcontext() if memoire else cnx.cursor()) as cur:
         for q in avec_reponse:
             ligne = {"id": q["id"], "question": q["question"]}
             for type_r in recherche.TYPES:
@@ -132,8 +137,10 @@ def evaluer_recherche(questions: list[dict], non_verifiees: bool) -> dict:
             print(q["id"], " ".join(f"{t}={ligne[t]['rang']}" for t in recherche.TYPES))
 
     sortie = {"essai": informations_essai(non_verifiees), "nb_top": NB_TOP, "questions": lignes}
-    ecrire_json(RESULTATS / "recherche.json", sortie)
-    print(f"Écrit : {(RESULTATS / 'recherche.json').relative_to(RACINE)}")
+    if memoire:
+        sortie["essai"]["version"] = "démo en ligne : fichiers en mémoire, mots-clés classés par BM25"
+    ecrire_json(fichier, sortie)
+    print(f"Écrit : {fichier.relative_to(RACINE)}")
     return sortie
 
 
@@ -217,12 +224,15 @@ def rapport() -> None:
     lignes = ["# Résultats de l'évaluation", "",
               "> Fichier créé par `src/evaluer.py rapport`. Ne pas modifier à la main.", ""]
 
-    chemin = RESULTATS / "recherche.json"
-    if chemin.exists():
+    for chemin, titre in ((RESULTATS / "recherche.json", "Les 3 recherches"),
+                          (RESULTATS / "recherche_memoire.json", "Les 3 recherches, version démo en ligne (sans base)")):
+        if not chemin.exists():
+            continue
         rech = json.loads(chemin.read_text(encoding="utf-8"))
         qs = rech["questions"]
         types = ["mots_cles", "sens", "hybride"]
-        lignes += [f"## 1. Les 3 recherches ({len(qs)} questions avec réponse)", "",
+        lignes += [f"## {titre} ({len(qs)} questions avec réponse)", "",
+                   *([f"> {rech['essai']['version']}", ""] if rech["essai"].get("version") else []),
                    f"Essai du {rech['essai']['date']}"
                    + ("" if rech["essai"]["questions_verifiees"] else " — ⚠️ questions NON vérifiées"), "",
                    "| | Mots-clés | Sens | Hybride |", "|---|---|---|---|"]

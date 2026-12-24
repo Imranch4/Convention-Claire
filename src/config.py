@@ -35,7 +35,14 @@ def connexion():
 
 
 def vecteurs(textes: list[str]) -> list[list[float]]:
-    """Transforme des textes en vecteurs avec le modèle bge-m3 (Ollama, en local)."""
+    """
+    Transforme des textes en vecteurs avec le modèle bge-m3 : par Ollama en local, ou
+    directement dans l'application si VECTEURS_SUR_PLACE=1 (démo en ligne, sans Ollama).
+    """
+    if os.getenv("VECTEURS_SUR_PLACE") == "1":
+        import vecteurs_sur_place
+
+        return vecteurs_sur_place.vecteurs(textes)
     reponse = httpx.post(f"{OLLAMA_URL}/api/embed",
                          json={"model": MODELE_VECTEURS, "input": textes}, timeout=600)
     reponse.raise_for_status()

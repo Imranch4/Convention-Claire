@@ -264,6 +264,8 @@ _graphe = None
 
 def date_donnees() -> str | None:
     """La date des données (table source), pour « Textes à jour au … »."""
+    if recherche.recherche_memoire.actif():
+        return recherche.recherche_memoire.date_donnees()
     try:
         with connexion() as cnx:
             ligne = cnx.execute("SELECT date_donnees FROM source WHERE idcc = '1486'").fetchone()

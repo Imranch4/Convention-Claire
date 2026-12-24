@@ -60,3 +60,7 @@ Desktop.ini
 
 # --- Verrou du script de création des tâches GitHub ---
 outils/.creation_en_cours
+
+# Démo en ligne : données exportées et dossier préparé pour Hugging Face (régénérés par script)
+deploiement/donnees/
+deploiement/space/

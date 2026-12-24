@@ -1,0 +1,730 @@
+{
+ "essai": {
+  "date": "2026-12-24T17:14:22",
+  "questions_verifiees": true,
+  "version": "démo en ligne : fichiers en mémoire, mots-clés classés par BM25"
+ },
+ "nb_top": 5,
+ "questions": [
+  {
+   "id": "Q01",
+   "question": "Quelle est la durée du préavis de démission d'un cadre ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.134
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 8.252
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.174
+   }
+  },
+  {
+   "id": "Q02",
+   "question": "Un ETAM avec 1 an d'ancienneté démissionne : combien de temps dure son préavis ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.005
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.235
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.17
+   }
+  },
+  {
+   "id": "Q03",
+   "question": "Quelle est la durée maximale de la période d'essai d'un cadre ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.003
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.126
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.338
+   }
+  },
+  {
+   "id": "Q04",
+   "question": "Peut-on renouveler la période d'essai d'un ETAM, et à quelle condition ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.008
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.241
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.213
+   }
+  },
+  {
+   "id": "Q05",
+   "question": "L'employeur met fin à la période d'essai d'un salarié présent depuis 2 mois : quel délai de prévenance doit-il respecter ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.016
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.351
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.269
+   }
+  },
+  {
+   "id": "Q06",
+   "question": "À partir de quelle ancienneté un salarié licencié a-t-il droit à l'indemnité de licenciement ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.011
+   },
+   "sens": {
+    "rang": 2,
+    "duree_s": 2.205
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.264
+   }
+  },
+  {
+   "id": "Q07",
+   "question": "Comment se calcule l'indemnité de licenciement d'un cadre qui a 5 ans d'ancienneté ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.007
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.26
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.279
+   }
+  },
+  {
+   "id": "Q08",
+   "question": "Pendant son préavis de licenciement, un salarié peut-il s'absenter pour chercher un emploi ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.004
+   },
+   "sens": {
+    "rang": 2,
+    "duree_s": 2.245
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.199
+   }
+  },
+  {
+   "id": "Q09",
+   "question": "L'employeur peut-il dispenser un salarié d'effectuer son préavis, et doit-il quand même le payer ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.009
+   },
+   "sens": {
+    "rang": 2,
+    "duree_s": 2.194
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.211
+   }
+  },
+  {
+   "id": "Q10",
+   "question": "Quel préavis doit respecter un salarié qui part à la retraite avec 3 ans d'ancienneté ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.01
+   },
+   "sens": {
+    "rang": 2,
+    "duree_s": 2.225
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.236
+   }
+  },
+  {
+   "id": "Q11",
+   "question": "À partir de quel âge l'employeur peut-il mettre un salarié à la retraite sans lui demander son accord ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.022
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.239
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.224
+   }
+  },
+  {
+   "id": "Q12",
+   "question": "Comment est calculée l'indemnité de départ volontaire à la retraite ?",
+   "mots_cles": {
+    "rang": 3,
+    "duree_s": 0.008
+   },
+   "sens": {
+    "rang": 3,
+    "duree_s": 2.225
+   },
+   "hybride": {
+    "rang": 3,
+    "duree_s": 2.245
+   }
+  },
+  {
+   "id": "Q13",
+   "question": "Combien de jours de congés payés par an prévoit la convention Syntec ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.008
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.22
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.194
+   }
+  },
+  {
+   "id": "Q14",
+   "question": "Un salarié a 10 ans d'ancienneté : a-t-il droit à des jours de congés en plus ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.012
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.211
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.253
+   }
+  },
+  {
+   "id": "Q15",
+   "question": "Avant quelle date l'employeur doit-il prévenir les salariés de la fermeture de l'entreprise pendant l'été ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.01
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.387
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.33
+   }
+  },
+  {
+   "id": "Q16",
+   "question": "Combien de jours de congé pour un mariage ou un Pacs ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.006
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.158
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.209
+   }
+  },
+  {
+   "id": "Q17",
+   "question": "Combien de jours d'absence pour la naissance d'un enfant ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.006
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.25
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.204
+   }
+  },
+  {
+   "id": "Q18",
+   "question": "Mon salarié doit garder son enfant malade : a-t-il droit à des jours, et sont-ils payés ?",
+   "mots_cles": {
+    "rang": null,
+    "duree_s": 0.01
+   },
+   "sens": {
+    "rang": null,
+    "duree_s": 2.246
+   },
+   "hybride": {
+    "rang": 7,
+    "duree_s": 2.243
+   }
+  },
+  {
+   "id": "Q19",
+   "question": "Que prévoit la convention en cas de décès d'un enfant de moins de 25 ans ?",
+   "mots_cles": {
+    "rang": 3,
+    "duree_s": 0.007
+   },
+   "sens": {
+    "rang": 2,
+    "duree_s": 2.23
+   },
+   "hybride": {
+    "rang": 2,
+    "duree_s": 2.237
+   }
+  },
+  {
+   "id": "Q20",
+   "question": "Un salarié peut-il prendre un congé sans solde ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.006
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.22
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.277
+   }
+  },
+  {
+   "id": "Q21",
+   "question": "Combien d'heures supplémentaires un ETAM peut-il faire par an ?",
+   "mots_cles": {
+    "rang": 2,
+    "duree_s": 0.005
+   },
+   "sens": {
+    "rang": 2,
+    "duree_s": 2.18
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.226
+   }
+  },
+  {
+   "id": "Q22",
+   "question": "Comment est payé un dimanche travaillé de façon exceptionnelle ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.003
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.212
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.234
+   }
+  },
+  {
+   "id": "Q23",
+   "question": "Quelle majoration pour un ETAM qui travaille habituellement la nuit ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.003
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.215
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.216
+   }
+  },
+  {
+   "id": "Q24",
+   "question": "Qu'est-ce que la prime de vacances et combien représente-t-elle ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.004
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.2
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.192
+   }
+  },
+  {
+   "id": "Q25",
+   "question": "Un 13e mois peut-il remplacer la prime de vacances ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.005
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.18
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.214
+   }
+  },
+  {
+   "id": "Q26",
+   "question": "Quelles informations doivent figurer sur le bulletin de paie ?",
+   "mots_cles": {
+    "rang": 6,
+    "duree_s": 0.007
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.205
+   },
+   "hybride": {
+    "rang": 2,
+    "duree_s": 2.188
+   }
+  },
+  {
+   "id": "Q27",
+   "question": "Un salarié a-t-il le droit de parler des projets de nos clients à l'extérieur ?",
+   "mots_cles": {
+    "rang": 3,
+    "duree_s": 0.063
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.256
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.2
+   }
+  },
+  {
+   "id": "Q28",
+   "question": "Un salarié malade doit prévenir son employeur dans quel délai ?",
+   "mots_cles": {
+    "rang": 3,
+    "duree_s": 0.007
+   },
+   "sens": {
+    "rang": 2,
+    "duree_s": 2.189
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.216
+   }
+  },
+  {
+   "id": "Q29",
+   "question": "Dans quel délai le salarié doit-il envoyer son certificat médical ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.01
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.322
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.198
+   }
+  },
+  {
+   "id": "Q30",
+   "question": "Un cadre en arrêt maladie garde-t-il son salaire, et pendant combien de temps ?",
+   "mots_cles": {
+    "rang": 2,
+    "duree_s": 0.006
+   },
+   "sens": {
+    "rang": 4,
+    "duree_s": 2.208
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.254
+   }
+  },
+  {
+   "id": "Q31",
+   "question": "À partir de quelle ancienneté l'employeur complète-t-il le salaire en cas de maladie non professionnelle ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.009
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.16
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.211
+   }
+  },
+  {
+   "id": "Q32",
+   "question": "Une salariée enceinte a-t-elle droit à une réduction de son temps de travail ?",
+   "mots_cles": {
+    "rang": 2,
+    "duree_s": 0.007
+   },
+   "sens": {
+    "rang": 2,
+    "duree_s": 2.224
+   },
+   "hybride": {
+    "rang": 2,
+    "duree_s": 2.27
+   }
+  },
+  {
+   "id": "Q33",
+   "question": "Dans quel délai un nouveau salarié doit-il passer sa visite d'information et de prévention ?",
+   "mots_cles": {
+    "rang": 2,
+    "duree_s": 0.01
+   },
+   "sens": {
+    "rang": null,
+    "duree_s": 2.206
+   },
+   "hybride": {
+    "rang": 3,
+    "duree_s": 2.198
+   }
+  },
+  {
+   "id": "Q34",
+   "question": "Un salarié peut-il refuser une modification importante de son contrat de travail ?",
+   "mots_cles": {
+    "rang": 2,
+    "duree_s": 0.007
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.214
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.199
+   }
+  },
+  {
+   "id": "Q35",
+   "question": "Comment sont remboursés les frais quand un salarié se déplace chez un client ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.004
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.167
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.172
+   }
+  },
+  {
+   "id": "Q36",
+   "question": "En quelle classe un cadre voyage-t-il en train pour le travail ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.005
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.182
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.23
+   }
+  },
+  {
+   "id": "Q37",
+   "question": "Un salarié peut-il utiliser sa voiture personnelle pour une mission ?",
+   "mots_cles": {
+    "rang": 9,
+    "duree_s": 0.007
+   },
+   "sens": {
+    "rang": 2,
+    "duree_s": 2.233
+   },
+   "hybride": {
+    "rang": 2,
+    "duree_s": 2.224
+   }
+  },
+  {
+   "id": "Q38",
+   "question": "Un salarié peut-il travailler depuis chez lui ?",
+   "mots_cles": {
+    "rang": null,
+    "duree_s": 0.007
+   },
+   "sens": {
+    "rang": null,
+    "duree_s": 2.211
+   },
+   "hybride": {
+    "rang": null,
+    "duree_s": 2.244
+   }
+  },
+  {
+   "id": "Q39",
+   "question": "Quelle présence minimale sur site est recommandée pour un salarié en télétravail ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.012
+   },
+   "sens": {
+    "rang": 3,
+    "duree_s": 2.214
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.194
+   }
+  },
+  {
+   "id": "Q40",
+   "question": "Combien de jours par an au maximum peut travailler un cadre au forfait jours ?",
+   "mots_cles": {
+    "rang": 2,
+    "duree_s": 0.006
+   },
+   "sens": {
+    "rang": 5,
+    "duree_s": 2.229
+   },
+   "hybride": {
+    "rang": 2,
+    "duree_s": 2.351
+   }
+  },
+  {
+   "id": "Q41",
+   "question": "Quelle rémunération minimale, en pourcentage du minimum conventionnel, pour un cadre au forfait annuel en jours ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.008
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.253
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.263
+   }
+  },
+  {
+   "id": "Q42",
+   "question": "Quelle est la durée hebdomadaire de travail des salariés en modalités standard ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.009
+   },
+   "sens": {
+    "rang": 1,
+    "duree_s": 2.161
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.248
+   }
+  },
+  {
+   "id": "Q43",
+   "question": "Combien de jours d'absence pour une salariée qui fait une fausse couche ?",
+   "mots_cles": {
+    "rang": 3,
+    "duree_s": 0.005
+   },
+   "sens": {
+    "rang": 5,
+    "duree_s": 2.236
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.181
+   }
+  },
+  {
+   "id": "Q44",
+   "question": "En activité partielle, quel montant minimum est garanti au salarié ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.004
+   },
+   "sens": {
+    "rang": 2,
+    "duree_s": 2.156
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.219
+   }
+  },
+  {
+   "id": "Q45",
+   "question": "Quel est le taux de cotisation prévoyance sur la tranche 1 du salaire ?",
+   "mots_cles": {
+    "rang": 1,
+    "duree_s": 0.007
+   },
+   "sens": {
+    "rang": 2,
+    "duree_s": 2.277
+   },
+   "hybride": {
+    "rang": 1,
+    "duree_s": 2.272
+   }
+  }
+ ]
+}

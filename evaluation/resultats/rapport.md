@@ -2,7 +2,7 @@
 
 > Fichier créé par `src/evaluer.py rapport`. Ne pas modifier à la main.
 
-## 1. Les 3 recherches (45 questions avec réponse)
+## Les 3 recherches (45 questions avec réponse)
 
 Essai du 2026-12-24T13:28:04
 
@@ -15,6 +15,22 @@ Essai du 2026-12-24T13:28:04
 | Temps médian | 0.03 s | 2.21 s | 2.25 s |
 
 Questions où l'hybride ne trouve pas le bon article dans les 5 premiers : Q06, Q08, Q28, Q33, Q37, Q38, Q39, Q42, Q43
+
+## Les 3 recherches, version démo en ligne (sans base) (45 questions avec réponse)
+
+> démo en ligne : fichiers en mémoire, mots-clés classés par BM25
+
+Essai du 2026-12-24T17:14:22
+
+| | Mots-clés | Sens | Hybride |
+|---|---|---|---|
+| Bon article en 1re place | 30/45 (67 %) | 26/45 (58 %) | 36/45 (80 %) |
+| Bon article dans les 3 premiers | 41/45 (91 %) | 39/45 (87 %) | 43/45 (96 %) |
+| Bon article dans les 5 premiers | 41/45 (91 %) | 42/45 (93 %) | 43/45 (96 %) |
+| Score MRR (1 = toujours 1er) | 0.78 | 0.73 | 0.87 |
+| Temps médian | 0.01 s | 2.22 s | 2.22 s |
+
+Questions où l'hybride ne trouve pas le bon article dans les 5 premiers : Q18, Q38
 
 ## Assistant version 1 : groq (openai/gpt-oss-120b), recherche hybride
 

@@ -20,6 +20,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import recherche_memoire  # noqa: E402
 from config import connexion, vecteurs  # noqa: E402
 
 TYPES = ("mots_cles", "sens", "hybride")
@@ -140,22 +141,31 @@ def rechercher(question: str, type_recherche: str = "hybride", nb: int = 5, cur=
     """Point d'entrée unique : lance la recherche demandée."""
     if type_recherche not in TYPES:
         raise ValueError(f"Type de recherche inconnu : {type_recherche}. Choix : {TYPES}")
+    if recherche_memoire.actif():
+        # Démo en ligne : pas de base, les données sont dans des fichiers (étape 10)
+        return _rechercher(type_recherche, nb,
+                           lambda n: recherche_memoire.recherche_mots_cles(question, n),
+                           lambda n: recherche_memoire.recherche_sens(question, n))
     fermer = cur is None
     if cur is None:
         cnx = connexion()
         cur = cnx.cursor()
     try:
-        if type_recherche == "mots_cles":
-            return recherche_mots_cles(cur, question, nb)
-        if type_recherche == "sens":
-            return recherche_sens(cur, question, nb)
-        # Hybride : on prend plus de candidats dans chaque liste avant de fusionner
-        listes = {"mots_cles": recherche_mots_cles(cur, question, 20),
-                  "sens": recherche_sens(cur, question, 20)}
-        return fusion_rrf(listes, nb)
+        return _rechercher(type_recherche, nb,
+                           lambda n: recherche_mots_cles(cur, question, n),
+                           lambda n: recherche_sens(cur, question, n))
     finally:
         if fermer:
             cnx.close()
+
+
+def _rechercher(type_recherche: str, nb: int, mots_cles, sens) -> list[Resultat]:
+    if type_recherche == "mots_cles":
+        return mots_cles(nb)
+    if type_recherche == "sens":
+        return sens(nb)
+    # Hybride : on prend plus de candidats dans chaque liste avant de fusionner
+    return fusion_rrf({"mots_cles": mots_cles(20), "sens": sens(20)}, nb)
 
 
 def main() -> None:

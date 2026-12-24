@@ -1,5 +1,7 @@
 # Lance PostgreSQL avec l'extension pgvector dans Docker.
-# Démarrer : docker compose up -d      Arrêter : docker compose down
+# Démarrer la base : docker compose up -d      Arrêter : docker compose down
+# Démarrer aussi l'interface : docker compose --profile appli up -d --build
+#   puis ouvrir http://127.0.0.1:7860 (Ollama doit tourner sur l'ordinateur)
 # Le mot de passe est lu dans le fichier .env (jamais écrit ici).
 
 services:
@@ -23,6 +25,25 @@ services:
       interval: 5s
       timeout: 5s
       retries: 10
+
+  appli:
+    build: .
+    container_name: convention-claire-appli
+    profiles: ["appli"]   # ne démarre que si on le demande (--profile appli)
+    env_file: .env
+    environment:
+      # Dans Docker, la base s'appelle « base » et écoute sur 5432
+      POSTGRES_HOST: base
+      POSTGRES_PORT: "5432"
+      # Ollama tourne sur l'ordinateur, en dehors de Docker
+      OLLAMA_URL: http://host.docker.internal:11434
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "127.0.0.1:7860:7860"
+    depends_on:
+      base:
+        condition: service_healthy
 
 volumes:
   donnees_postgres:
