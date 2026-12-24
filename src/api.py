@@ -53,6 +53,9 @@ def poser_question(q: Question) -> dict:
         return assistant.demander(q.question, q.type_recherche)
     except SystemExit as erreur:  # réglage manquant dans .env
         raise HTTPException(status_code=503, detail=str(erreur)) from None
+    except llm.LimiteAtteinte as erreur:  # offre gratuite de Groq épuisée pour l'instant
+        raise HTTPException(status_code=429, detail="Trop de questions en ce moment, réessayez plus tard.",
+                            headers={"Retry-After": str(int(erreur.attente_s))}) from None
     except Exception as erreur:
         # On ne renvoie pas la question dans le message d'erreur
         raise HTTPException(status_code=500, detail=f"Erreur interne : {type(erreur).__name__}") from None

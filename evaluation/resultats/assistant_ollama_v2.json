@@ -1,0 +1,1600 @@
+{
+ "essai": {
+  "date": "2026-12-24T13:45:57",
+  "questions_verifiees": true,
+  "fournisseur": "ollama",
+  "modele": "qwen2.5:7b",
+  "version": "2"
+ },
+ "questions": {
+  "Q01": {
+   "question": "Quelle est la durée du préavis de démission d'un cadre ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la durée du préavis de démission d'un cadre ?",
+   "reponse": "La durée du préavis de démission d'un cadre est de 3 mois [1]. Cette règle peut être modifiée par un accord entre les parties.",
+   "articles_trouves": [
+    "KALIARTI000047513833",
+    "KALIARTI000047513837",
+    "KALIARTI000045170469",
+    "KALIARTI000005851319",
+    "KALIARTI000005851638"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513833"
+   ],
+   "duree_s": 218.33,
+   "jetons_entree": 4207,
+   "jetons_sortie": 88,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q02": {
+   "question": "Un ETAM avec 1 an d'ancienneté démissionne : combien de temps dure son préavis ?",
+   "attendu": "reponse",
+   "reformulation": "Combien de temps dure le préavis d'un employé technique d'administration et de maintenance (ETAM) avec 1 an d'ancienneté ?",
+   "reponse": "Pour un ETAM avec 1 an d'ancienneté, le préavis dure 1 mois [1]. Cette règle ne distingue pas entre les différentes catégories d'ETAM ou l'ancienneté exacte, elle s'applique directement à cette situation.",
+   "articles_trouves": [
+    "KALIARTI000047513833",
+    "KALIARTI000047513839",
+    "KALIARTI000047513829",
+    "KALIARTI000047513837",
+    "KALIARTI000005851591"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513833"
+   ],
+   "duree_s": 185.03,
+   "jetons_entree": 4031,
+   "jetons_sortie": 142,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q03": {
+   "question": "Quelle est la durée maximale de la période d'essai d'un cadre ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la durée maximale de la période d'essai d'un cadre ?",
+   "reponse": "Selon l'article [2], la durée maximale de la période d'essai pour un cadre est de 4 mois. Cette règle s'applique aux emplois ingénieurs et cadres, dont le coefficient se situe entre 95 et 270 dans la grille de classification. [2]",
+   "articles_trouves": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825",
+    "KALIARTI000045170469",
+    "KALIARTI000047513902",
+    "KALIARTI000046435282"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513825"
+   ],
+   "duree_s": 306.86,
+   "jetons_entree": 7013,
+   "jetons_sortie": 129,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q04": {
+   "question": "Peut-on renouveler la période d'essai d'un ETAM, et à quelle condition ?",
+   "attendu": "reponse",
+   "reformulation": "Peut-on renouveler la période d'essai d'un employé technique d'administration et de maintenance (ETAM) et à quelle condition ?",
+   "reponse": "Oui, la période d'essai peut être renouvelée pour les employés techniques, administratifs et méthodologiques (ETAM) du coefficient 230 au coefficient 250 inclus, et pour les ingénieurs et cadres du coefficient 95 au coefficient 270 inclus. Le renouvellement est exceptionnel et doit faire l'objet d'un accord écrit entre le salarié et l'employeur. [1]",
+   "articles_trouves": [
+    "KALIARTI000047513825",
+    "KALIARTI000046033577",
+    "KALIARTI000024464420",
+    "KALIARTI000047513841",
+    "KALIARTI000047513845"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513825"
+   ],
+   "duree_s": 306.09,
+   "jetons_entree": 6578,
+   "jetons_sortie": 175,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q05": {
+   "question": "L'employeur met fin à la période d'essai d'un salarié présent depuis 2 mois : quel délai de prévenance doit-il respecter ?",
+   "attendu": "reponse",
+   "reformulation": "Quel délai de prévenance l'employeur doit-il respecter pour mettre fin à la période d'essai d'un salarié présent depuis 2 mois ?",
+   "reponse": "Selon l'article [1], pour un salarié présent depuis 2 mois, le délai de prévenance à l'initiative de l'employeur est de 2 semaines. [1]",
+   "articles_trouves": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825",
+    "KALIARTI000049620733",
+    "KALIARTI000047348380",
+    "KALIARTI000029264470"
+   ],
+   "articles_cites": [
+    "KALIARTI000046033577"
+   ],
+   "duree_s": 328.02,
+   "jetons_entree": 7286,
+   "jetons_sortie": 119,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q06": {
+   "question": "À partir de quelle ancienneté un salarié licencié a-t-il droit à l'indemnité de licenciement ?",
+   "attendu": "reponse",
+   "reformulation": "À partir de quelle ancienneté un salarié bénéficie-t-il de l'indemnité de licenciement ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047513843",
+    "KALIARTI000047513889",
+    "KALIARTI000047348387",
+    "KALIARTI000005851322",
+    "KALIARTI000053434111"
+   ],
+   "articles_cites": [],
+   "duree_s": 182.91,
+   "jetons_entree": 3867,
+   "jetons_sortie": 63,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q07": {
+   "question": "Comment se calcule l'indemnité de licenciement d'un cadre qui a 5 ans d'ancienneté ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le montant de l'indemnité de licenciement pour un cadre ayant 5 ans d'ancienneté ?",
+   "reponse": "Les grilles de salaires minimaux ne sont pas traitées par cette version : plusieurs grilles anciennes restent marquées « en vigueur » dans la base officielle, et je risquerais de vous donner un montant périmé. Consultez les textes « Salaires » de la convention Syntec sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 14.74,
+   "jetons_entree": 273,
+   "jetons_sortie": 54,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "salaires",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q08": {
+   "question": "Pendant son préavis de licenciement, un salarié peut-il s'absenter pour chercher un emploi ?",
+   "attendu": "reponse",
+   "reformulation": "Pendant son préavis de licenciement, un salarié peut-il s'absenter pour chercher un emploi ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000049764132",
+    "KALIARTI000047348411",
+    "KALIARTI000047348397",
+    "KALIARTI000029264470",
+    "KALIARTI000005851690"
+   ],
+   "articles_cites": [],
+   "duree_s": 179.38,
+   "jetons_entree": 4065,
+   "jetons_sortie": 61,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q09": {
+   "question": "L'employeur peut-il dispenser un salarié d'effectuer son préavis, et doit-il quand même le payer ?",
+   "attendu": "reponse",
+   "reformulation": "L'employeur peut-il dispenser un salarié de l'effectuer son préavis et doit-il quand même le lui verser ?",
+   "reponse": "Selon l'article [1], l'employeur peut bien dispenser un salarié de son préavis. Dans ce cas, une indemnité compensatrice de préavis pour la période non effectuée doit être versée. Le salarié reste néanmoins rémunéré pour la période de préavis effectivement travaillée.",
+   "articles_trouves": [
+    "KALIARTI000027661896",
+    "KALIARTI000047513837",
+    "KALIARTI000052038181",
+    "KALIARTI000029264470",
+    "KALIARTI000028465407"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513837"
+   ],
+   "duree_s": 215.0,
+   "jetons_entree": 4187,
+   "jetons_sortie": 134,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 2,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q10": {
+   "question": "Quel préavis doit respecter un salarié qui part à la retraite avec 3 ans d'ancienneté ?",
+   "attendu": "reponse",
+   "reformulation": "Quel préavis doit respecter un salarié qui part à la retraite avec 3 ans d'ancienneté ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047513841",
+    "KALIARTI000021291205",
+    "KALIARTI000047513833",
+    "KALIARTI000020851801",
+    "KALIARTI000026804520"
+   ],
+   "articles_cites": [],
+   "duree_s": 168.81,
+   "jetons_entree": 3795,
+   "jetons_sortie": 65,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q11": {
+   "question": "À partir de quel âge l'employeur peut-il mettre un salarié à la retraite sans lui demander son accord ?",
+   "attendu": "reponse",
+   "reformulation": "À partir de quel âge l'employeur peut-il mettre un salarié à la retraite sans lui demander son accord ?",
+   "reponse": "Selon l'article [1], l'employeur peut mettre un salarié à la retraite sans son accord dès l'âge de 70 ans. Pour les salariés âgés de 65 à 69 ans, l'employeur peut interroger le salarié sur son intention de quitter l'entreprise, mais ne peut pas procéder à la mise à la retraite sans son accord.",
+   "articles_trouves": [
+    "KALIARTI000047513841",
+    "KALIARTI000029264470",
+    "KALIARTI000021291205",
+    "KALIARTI000018659228",
+    "KALIARTI000026804520"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513841"
+   ],
+   "duree_s": 254.06,
+   "jetons_entree": 4965,
+   "jetons_sortie": 157,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q12": {
+   "question": "Comment est calculée l'indemnité de départ volontaire à la retraite ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le calcul de l'indemnité de départ volontaire à la retraite ?",
+   "reponse": "L'indemnité de départ volontaire à la retraite est calculée en fonction de l'ancienneté acquise. Pour 5 ans d'ancienneté, l'indemnité est de 1 mois de rémunération. Pour chaque année supplémentaire à partir de la 6e année, s'ajoute 1/5 de mois de rémunération. La rémunération est calculée comme 1/12 de la rémunération des 12 derniers mois avant la notification de la rupture du contrat de travail [1].",
+   "articles_trouves": [
+    "KALIARTI000047513843",
+    "KALIARTI000026912334",
+    "KALIARTI000054225671",
+    "KALIARTI000047513839",
+    "KALIARTI000005851325"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513843"
+   ],
+   "duree_s": 370.95,
+   "jetons_entree": 4272,
+   "jetons_sortie": 189,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q13": {
+   "question": "Combien de jours de congés payés par an prévoit la convention Syntec ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le nombre de jours de congés payés annuels selon la convention Syntec ?",
+   "reponse": "Les grilles de salaires minimaux ne sont pas traitées par cette version : plusieurs grilles anciennes restent marquées « en vigueur » dans la base officielle, et je risquerais de vous donner un montant périmé. Consultez les textes « Salaires » de la convention Syntec sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 12.65,
+   "jetons_entree": 263,
+   "jetons_sortie": 43,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "salaires",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q14": {
+   "question": "Un salarié a 10 ans d'ancienneté : a-t-il droit à des jours de congés en plus ?",
+   "attendu": "reponse",
+   "reformulation": "Un salarié ayant 10 ans d'ancienneté bénéficie-t-il de jours de congés supplémentaires ?",
+   "reponse": "Oui, un salarié ayant 10 ans d'ancienneté a droit à 2 jours ouvrés supplémentaires de congés payés [2]. Ces congés sont accordés indépendamment de l'application des stipulations relatives aux congés pour événements familiaux.",
+   "articles_trouves": [
+    "KALIARTI000047513845",
+    "KALIARTI000029264470",
+    "KALIARTI000047513923",
+    "KALIARTI000053769476",
+    "KALIARTI000029330146"
+   ],
+   "articles_cites": [],
+   "duree_s": 354.96,
+   "jetons_entree": 5798,
+   "jetons_sortie": 131,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": false
+   }
+  },
+  "Q15": {
+   "question": "Avant quelle date l'employeur doit-il prévenir les salariés de la fermeture de l'entreprise pendant l'été ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la date limite pour l'employeur de prévenir les salariés concernant la fermeture de l'entreprise durant les vacances d'été ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000044253082",
+    "KALIARTI000047348380",
+    "KALIARTI000047513831",
+    "KALIARTI000029264470",
+    "KALIARTI000049620733"
+   ],
+   "articles_cites": [],
+   "duree_s": 274.85,
+   "jetons_entree": 4462,
+   "jetons_sortie": 73,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q16": {
+   "question": "Combien de jours de congé pour un mariage ou un Pacs ?",
+   "attendu": "reponse",
+   "reformulation": "Combien de jours de congé pour un mariage ou un décès ?",
+   "reponse": "Selon l'article 5.7 de la convention collective [1], pour un mariage ou un Pacs, un salarié est éligible à 4 jours ouvrés d'absence.",
+   "articles_trouves": [
+    "KALIARTI000053769478",
+    "KALIARTI000047513845",
+    "KALIARTI000029264470",
+    "KALIARTI000029330146",
+    "KALIARTI000047513849"
+   ],
+   "articles_cites": [
+    "KALIARTI000053769478"
+   ],
+   "duree_s": 357.05,
+   "jetons_entree": 4751,
+   "jetons_sortie": 96,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q17": {
+   "question": "Combien de jours d'absence pour la naissance d'un enfant ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le nombre de jours d'absence accordés pour la naissance d'un enfant ?",
+   "reponse": "Selon l'article 5.7 de la convention collective [1], pour la naissance d'un enfant, une autorisation d'absence de 3 jours ouvrés consécutifs est accordée. Ces jours peuvent commencer à courir soit le jour de la naissance de l'enfant, soit le premier jour ouvré qui suit cette date.",
+   "articles_trouves": [
+    "KALIARTI000053769478",
+    "KALIARTI000029264470",
+    "KALIARTI000047513845",
+    "KALIARTI000029330146",
+    "KALIARTI000053434054"
+   ],
+   "articles_cites": [
+    "KALIARTI000053769478"
+   ],
+   "duree_s": 282.1,
+   "jetons_entree": 5202,
+   "jetons_sortie": 140,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q18": {
+   "question": "Mon salarié doit garder son enfant malade : a-t-il droit à des jours, et sont-ils payés ?",
+   "attendu": "reponse",
+   "reformulation": "Le salarié a-t-il droit à des jours de maladie, d'incapacité temporaire de travail pour garder son enfant malade et sont-ils payés ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047513889",
+    "KALIARTI000049764140",
+    "KALIARTI000053434111",
+    "KALIARTI000053434090",
+    "KALIARTI000047513845"
+   ],
+   "articles_cites": [],
+   "duree_s": 234.78,
+   "jetons_entree": 5152,
+   "jetons_sortie": 77,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q19": {
+   "question": "Que prévoit la convention en cas de décès d'un enfant de moins de 25 ans ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle disposition prévoit la convention en cas de décès d'un enfant de moins de 25 ans ?",
+   "reponse": "Selon l'article 5.7 de la convention collective [1], en cas de décès d'un enfant de moins de 25 ans, l'employé bénéficie d'un congé de 14 jours ouvrés. Ce congé peut être fractionné, mais l'employé doit informer l'entreprise 24 heures à l'avance de chaque période d'absence.",
+   "articles_trouves": [
+    "KALIARTI000053769478",
+    "KALIARTI000020888386",
+    "KALIARTI000020851801",
+    "KALIARTI000021291205",
+    "KALIARTI000052038167"
+   ],
+   "articles_cites": [
+    "KALIARTI000053769478"
+   ],
+   "duree_s": 287.03,
+   "jetons_entree": 5669,
+   "jetons_sortie": 150,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q20": {
+   "question": "Un salarié peut-il prendre un congé sans solde ?",
+   "attendu": "reponse",
+   "reformulation": "Un salarié peut-il bénéficier d'un congé sans salaire ?",
+   "reponse": "Un salarié peut prendre un congé sans solde, mais les modalités doivent être prévues par une notification écrite préalable [1]. Ce congé entraîne la suspension des effets du contrat de travail et le salarié retrouve ses droits et avantages antérieurs à l'expiration du congé. Cette règle s'applique à toutes les catégories de salariés mentionnées dans la convention collective [1].",
+   "articles_trouves": [
+    "KALIARTI000047513863",
+    "KALIARTI000018659221",
+    "KALIARTI000047513845",
+    "KALIARTI000053434090",
+    "KALIARTI000005851690"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513863"
+   ],
+   "duree_s": 248.84,
+   "jetons_entree": 5375,
+   "jetons_sortie": 149,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q21": {
+   "question": "Combien d'heures supplémentaires un ETAM peut-il faire par an ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le nombre maximum d'heures supplémentaires qu'un ETAM peut effectuer par an ?",
+   "reponse": "Un ETAM peut faire un contingent annuel de 130 heures supplémentaires [2]. Cette règle est spécifique à la catégorie des ETAM et ne s'applique pas aux ingénieurs et cadres qui sont soumis au contingent réglementaire [2].",
+   "articles_trouves": [
+    "KALIARTI000005851644",
+    "KALIARTI000047513868",
+    "KALIARTI000047513825",
+    "KALIARTI000046435282",
+    "KALIARTI000005851646"
+   ],
+   "articles_cites": [],
+   "duree_s": 216.71,
+   "jetons_entree": 4938,
+   "jetons_sortie": 120,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 2,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": false
+   }
+  },
+  "Q22": {
+   "question": "Comment est payé un dimanche travaillé de façon exceptionnelle ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la rémunération pour un dimanche travaillé de façon exceptionnelle ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047513923",
+    "KALIARTI000018659221",
+    "KALIARTI000028465400",
+    "KALIARTI000046033539",
+    "KALIARTI000046435282"
+   ],
+   "articles_cites": [],
+   "duree_s": 197.59,
+   "jetons_entree": 4339,
+   "jetons_sortie": 55,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q23": {
+   "question": "Quelle majoration pour un ETAM qui travaille habituellement la nuit ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle majoration pour un ETAM travaillant habituellement la nuit ?",
+   "reponse": "Selon l'article 6.4 [1], un ETAM qui travaille habituellement la nuit bénéficie d'une majoration de 25 % sur le taux horaire résultant du salaire minimal hiérarchique. Cette majoration est applicable si les heures de travail de nuit sont comprises dans une période de travail d'au moins 6 heures consécutives.",
+   "articles_trouves": [
+    "KALIARTI000047513878",
+    "KALIARTI000017855716",
+    "KALIARTI000047513923",
+    "KALIARTI000047652035",
+    "KALIARTI000017855710"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513878"
+   ],
+   "duree_s": 174.62,
+   "jetons_entree": 3584,
+   "jetons_sortie": 135,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q24": {
+   "question": "Qu'est-ce que la prime de vacances et combien représente-t-elle ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la prime de vacances et son montant ?",
+   "reponse": "Les grilles de salaires minimaux ne sont pas traitées par cette version : plusieurs grilles anciennes restent marquées « en vigueur » dans la base officielle, et je risquerais de vous donner un montant périmé. Consultez les textes « Salaires » de la convention Syntec sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 11.22,
+   "jetons_entree": 260,
+   "jetons_sortie": 35,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "salaires",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q25": {
+   "question": "Un 13e mois peut-il remplacer la prime de vacances ?",
+   "attendu": "reponse",
+   "reformulation": "Peut-on remplacer la prime de vacances par un 13e mois ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000044253107",
+    "KALIARTI000046033577",
+    "KALIARTI000047513825",
+    "KALIARTI000005851646",
+    "KALIARTI000005851690"
+   ],
+   "articles_cites": [],
+   "duree_s": 209.96,
+   "jetons_entree": 4434,
+   "jetons_sortie": 55,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q26": {
+   "question": "Quelles informations doivent figurer sur le bulletin de paie ?",
+   "attendu": "reponse",
+   "reformulation": "Quelles informations doivent figurer sur le bulletin de paie ?",
+   "reponse": "Le bulletin de paie doit comporter les mentions légales suivantes : le nom ou la raison sociale, l'adresse de l'employeur, le numéro SIRET de l'établissement, son numéro de code A.P.E. ; la référence de l'organisme auquel l'employeur verse les cotisations de sécurité sociale ainsi que le numéro d'immatriculation sous lequel ces cotisations sont versées ; le nom et le prénom de la personne à qui est délivré le bulletin de paie et l'emploi qu'elle occupe ; l'intitulé de la convention collective applicable ; la classification professionnelle et le coefficient hiérarchique correspondant ; la mention incitant à conserver le bulletin de paie sans limitation de durée [3].",
+   "articles_trouves": [
+    "KALIARTI000005851370",
+    "KALIARTI000005851317",
+    "KALIARTI000044253109",
+    "KALIARTI000031964535",
+    "KALIARTI000053434066"
+   ],
+   "articles_cites": [
+    "KALIARTI000044253109"
+   ],
+   "duree_s": 233.06,
+   "jetons_entree": 4485,
+   "jetons_sortie": 222,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 3,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q27": {
+   "question": "Un salarié a-t-il le droit de parler des projets de nos clients à l'extérieur ?",
+   "attendu": "reponse",
+   "reformulation": "Un salarié a-t-il le droit de communiquer sur les projets de nos clients à l'extérieur ?",
+   "reponse": "Selon les articles fournis, le droit à la déconnexion ne spécifie pas explicitement si un salarié peut ou non parler des projets de clients à l'extérieur. Ces articles portent principalement sur l'engagement de l'entreprise de ne pas solliciter le salarié pendant les temps de repos et l'absence d'obligation du salarié de répondre aux sollicitations pendant ces périodes. Ils ne couvrent pas le cas spécifique de la divulgation d'informations confidentielles à l'extérieur. [1] [2] [3]",
+   "articles_trouves": [
+    "KALIARTI000047348411",
+    "KALIARTI000027661896",
+    "KALIARTI000049764132",
+    "KALIARTI000005851690",
+    "KALIARTI000047348387"
+   ],
+   "articles_cites": [
+    "KALIARTI000047348411",
+    "KALIARTI000049764132",
+    "KALIARTI000047348387"
+   ],
+   "duree_s": 321.02,
+   "jetons_entree": 6395,
+   "jetons_sortie": 191,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": true,
+    "element_present": false,
+    "refus_a_tort": false,
+    "juste": false
+   }
+  },
+  "Q28": {
+   "question": "Un salarié malade doit prévenir son employeur dans quel délai ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le délai pour prévenir son employeur en cas de maladie ?",
+   "reponse": "Les grilles de salaires minimaux ne sont pas traitées par cette version : plusieurs grilles anciennes restent marquées « en vigueur » dans la base officielle, et je risquerais de vous donner un montant périmé. Consultez les textes « Salaires » de la convention Syntec sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 11.99,
+   "jetons_entree": 257,
+   "jetons_sortie": 40,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "salaires",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q29": {
+   "question": "Dans quel délai le salarié doit-il envoyer son certificat médical ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le délai dans lequel le salarié doit transmettre son certificat médical ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000027661896",
+    "KALIARTI000053434085",
+    "KALIARTI000027661897",
+    "KALIARTI000005851690",
+    "KALIARTI000032730106"
+   ],
+   "articles_cites": [],
+   "duree_s": 217.39,
+   "jetons_entree": 3825,
+   "jetons_sortie": 58,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q30": {
+   "question": "Un cadre en arrêt maladie garde-t-il son salaire, et pendant combien de temps ?",
+   "attendu": "reponse",
+   "reformulation": "Un cadre en maladie, incapacité temporaire de travail, maintien du salaire garde-t-il son salaire, et pendant combien de temps ?",
+   "reponse": "Les grilles de salaires minimaux ne sont pas traitées par cette version : plusieurs grilles anciennes restent marquées « en vigueur » dans la base officielle, et je risquerais de vous donner un montant périmé. Consultez les textes « Salaires » de la convention Syntec sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 17.46,
+   "jetons_entree": 266,
+   "jetons_sortie": 57,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "salaires",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q31": {
+   "question": "À partir de quelle ancienneté l'employeur complète-t-il le salaire en cas de maladie non professionnelle ?",
+   "attendu": "reponse",
+   "reformulation": "À partir de quelle ancienneté l'employeur complète-t-il le salaire en cas de maladie non professionnelle ?",
+   "reponse": "Selon l'article 9.2 de la convention collective, l'employeur complète le salaire en cas de maladie non professionnelle à partir d'un an d'ancienneté. Pour les ETAM ayant plus d'un an et moins de 5 ans d'ancienneté, il verse 30 jours à 100 % du salaire brut et les 60 jours suivants à 80 % du salaire brut. Pour les ingénieurs et cadres ayant plus d'un an d'ancienneté, il verse 90 jours à 100 % du salaire brut. [2]",
+   "articles_trouves": [
+    "KALIARTI000047513889",
+    "KALIARTI000047513841",
+    "KALIARTI000020888375",
+    "KALIARTI000048150738",
+    "KALIARTI000047513829"
+   ],
+   "articles_cites": [],
+   "duree_s": 269.15,
+   "jetons_entree": 5196,
+   "jetons_sortie": 210,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": false
+   }
+  },
+  "Q32": {
+   "question": "Une salariée enceinte a-t-elle droit à une réduction de son temps de travail ?",
+   "attendu": "reponse",
+   "reformulation": "Une salariée enceinte a-t-elle droit à une adaptation de son temps de travail ?",
+   "reponse": "Selon l'article 9.3 de l'Avenant n° 49 du 22 octobre 2025 relatif à la parentalité [1], une salariée enceinte bénéficie d'une réduction horaire rémunérée de 20 minutes par jour à partir du 3e mois de grossesse et de 30 minutes par jour à partir du 5e mois de grossesse. Cependant, cette règle ne prévoit pas de réduction de temps de travail supplémentaire au-delà de ces réductions horaires.",
+   "articles_trouves": [
+    "KALIARTI000053434085",
+    "KALIARTI000053434098",
+    "KALIARTI000053434090",
+    "KALIARTI000053434111",
+    "KALIARTI000049764140"
+   ],
+   "articles_cites": [
+    "KALIARTI000053434111"
+   ],
+   "duree_s": 289.68,
+   "jetons_entree": 5826,
+   "jetons_sortie": 183,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 4,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q33": {
+   "question": "Dans quel délai un nouveau salarié doit-il passer sa visite d'information et de prévention ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le délai pour que le nouveau salarié passe la visite d'information et de prévention ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000027661896",
+    "KALIARTI000029264470",
+    "KALIARTI000049620650",
+    "KALIARTI000027661897",
+    "KALIARTI000005851690"
+   ],
+   "articles_cites": [],
+   "duree_s": 175.12,
+   "jetons_entree": 3929,
+   "jetons_sortie": 58,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q34": {
+   "question": "Un salarié peut-il refuser une modification importante de son contrat de travail ?",
+   "attendu": "reponse",
+   "reformulation": "Un salarié peut-il refuser une modification importante de son contrat de travail ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047513898",
+    "KALIARTI000047513827",
+    "KALIARTI000005851689",
+    "KALIARTI000005851690",
+    "KALIARTI000029264470"
+   ],
+   "articles_cites": [],
+   "duree_s": 176.59,
+   "jetons_entree": 4019,
+   "jetons_sortie": 52,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": 2,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q35": {
+   "question": "Comment sont remboursés les frais quand un salarié se déplace chez un client ?",
+   "attendu": "reponse",
+   "reformulation": "Quels sont les modes de remboursement des frais de déplacement d'un salarié chez un client ?",
+   "reponse": "Les frais de déplacement chez un client sont remboursés par l'employeur, sauf si le salarié est responsable du déplacement et qu'il n'est pas possible de prolonger le séjour. Le remboursement peut être fait au prorata du temps de séjour effectué en cas de démission. [1] [2]",
+   "articles_trouves": [
+    "KALIARTI000044253140",
+    "KALIARTI000047513896",
+    "KALIARTI000047513898",
+    "KALIARTI000027661896",
+    "KALIARTI000018659221"
+   ],
+   "articles_cites": [
+    "KALIARTI000044253140",
+    "KALIARTI000047513896"
+   ],
+   "duree_s": 271.43,
+   "jetons_entree": 5955,
+   "jetons_sortie": 137,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 2,
+    "bon_article_cite": true,
+    "cite_un_autre_article": true,
+    "element_present": false,
+    "refus_a_tort": false,
+    "juste": false
+   }
+  },
+  "Q36": {
+   "question": "En quelle classe un cadre voyage-t-il en train pour le travail ?",
+   "attendu": "reponse",
+   "reformulation": "En quelle classe un cadre voyage-t-il en train pour effectuer son travail ?",
+   "reponse": "Selon l'article [1], un cadre voyage en 1re classe ou en confort équivalent en train pour le travail. Cela ne concerne pas les classes de voyage en avion qui sont mentionnées dans l'article [2] et ne sont pas pertinentes pour cette question.",
+   "articles_trouves": [
+    "KALIARTI000044253140",
+    "KALIARTI000053434054",
+    "KALIARTI000027661888",
+    "KALIARTI000044253132",
+    "KALIARTI000047348428"
+   ],
+   "articles_cites": [
+    "KALIARTI000044253140",
+    "KALIARTI000047348428"
+   ],
+   "duree_s": 290.13,
+   "jetons_entree": 6377,
+   "jetons_sortie": 120,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": true,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q37": {
+   "question": "Un salarié peut-il utiliser sa voiture personnelle pour une mission ?",
+   "attendu": "reponse",
+   "reformulation": "Un salarié peut-il utiliser sa voiture personnelle pour une mission ?",
+   "reponse": "Selon l'article 12.2 de la convention collective [1], l'utilisation d'un véhicule personnel pour une mission peut être prévue dans l'ordre de mission. Cependant, l'article ne précise pas explicitement si le salarié peut utiliser sa voiture personnelle sans ordre de mission. Il est recommandé de vérifier les conditions spécifiques définies par l'entreprise ou l'accord d'entreprise en vigueur [1].",
+   "articles_trouves": [
+    "KALIARTI000027661896",
+    "KALIARTI000047513900",
+    "KALIARTI000044253140",
+    "KALIARTI000044253137",
+    "KALIARTI000029264470"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513900"
+   ],
+   "duree_s": 264.86,
+   "jetons_entree": 5521,
+   "jetons_sortie": 148,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": true,
+    "element_present": false,
+    "refus_a_tort": false,
+    "juste": false
+   }
+  },
+  "Q38": {
+   "question": "Un salarié peut-il travailler depuis chez lui ?",
+   "attendu": "reponse",
+   "reformulation": "Un salarié peut-il effectuer du télétravail ?",
+   "reponse": "Oui, un salarié peut travailler depuis chez lui, mais cela dépend de l'organisation hybride de travail définie par l'entreprise. Le télétravail peut être régulier ou occasionnel, et l'employeur peut suspendre cette organisation pour des raisons liées à la mission ou à des nécessités de service [1]. Le salarié ne peut pas refuser une mission où le télétravail n'est pas applicable ou où le volume autorisé est inférieur à celui habituel [1]. Un délai de prévenance doit être respecté avant toute modification de l'organisation du travail [2].",
+   "articles_trouves": [
+    "KALIARTI000047348367",
+    "KALIARTI000047348380",
+    "KALIARTI000047348370",
+    "KALIARTI000047348361",
+    "KALIARTI000047348397"
+   ],
+   "articles_cites": [
+    "KALIARTI000047348367",
+    "KALIARTI000047348380"
+   ],
+   "duree_s": 311.17,
+   "jetons_entree": 6190,
+   "jetons_sortie": 187,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 3,
+    "bon_article_cite": false,
+    "cite_un_autre_article": true,
+    "element_present": false,
+    "refus_a_tort": false,
+    "juste": false
+   }
+  },
+  "Q39": {
+   "question": "Quelle présence minimale sur site est recommandée pour un salarié en télétravail ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle présence minimale sur site est recommandée pour un salarié en télétravail ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047348367",
+    "KALIARTI000047348380",
+    "KALIARTI000047348370",
+    "KALIARTI000047348361",
+    "KALIARTI000047348338"
+   ],
+   "articles_cites": [],
+   "duree_s": 208.81,
+   "jetons_entree": 4424,
+   "jetons_sortie": 55,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q40": {
+   "question": "Combien de jours par an au maximum peut travailler un cadre au forfait jours ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le nombre maximum de jours par an au forfait pour un cadre ?",
+   "reponse": "Selon l'article [1], un cadre au forfait jours peut travailler jusqu'à 218 jours par an pour un droit à congés payés complet. Au-delà, il peut renoncer à des jours de repos moyennant une majoration de 20 % jusqu'à 222 jours, et 35 % au-delà de 222 jours. Cependant, le nombre de jours travaillés ne peut excéder 230 jours.",
+   "articles_trouves": [
+    "KALIARTI000029264470",
+    "KALIARTI000049764138",
+    "KALIARTI000029330146",
+    "KALIARTI000047513923",
+    "KALIARTI000029330160"
+   ],
+   "articles_cites": [
+    "KALIARTI000029330146"
+   ],
+   "duree_s": 198.8,
+   "jetons_entree": 4123,
+   "jetons_sortie": 162,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": true,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": false
+   }
+  },
+  "Q41": {
+   "question": "Quelle rémunération minimale, en pourcentage du minimum conventionnel, pour un cadre au forfait annuel en jours ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle rémunération minimale, en pourcentage du minimum conventionnel, pour un cadre au forfait annuel en jours ?",
+   "reponse": "Selon l'article [4.4], un cadre au forfait annuel en jours doit percevoir une rémunération annuelle au moins égale à 120 % du minimum conventionnel de sa catégorie. Cependant, pour les cadres classés en position 2.3 de la grille de classification des cadres, cette rémunération doit être au moins égale à 122 % du minimum conventionnel de sa catégorie.",
+   "articles_trouves": [
+    "KALIARTI000049764138",
+    "KALIARTI000018659221",
+    "KALIARTI000029264470",
+    "KALIARTI000047348418",
+    "KALIARTI000049764147"
+   ],
+   "articles_cites": [],
+   "duree_s": 264.73,
+   "jetons_entree": 5524,
+   "jetons_sortie": 169,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": false
+   }
+  },
+  "Q42": {
+   "question": "Quelle est la durée hebdomadaire de travail des salariés en modalités standard ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la durée hebdomadaire de travail des agents en régime standard ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000005851688",
+    "KALIARTI000005851644",
+    "KALIARTI000027661888",
+    "KALIARTI000049764140",
+    "KALIARTI000018659221"
+   ],
+   "articles_cites": [],
+   "duree_s": 238.64,
+   "jetons_entree": 4568,
+   "jetons_sortie": 54,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q43": {
+   "question": "Combien de jours d'absence pour une salariée qui fait une fausse couche ?",
+   "attendu": "reponse",
+   "reformulation": "Combien de jours d'absence pour une salariée en cas d'arrêt maladie suite à une fausse couche ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000029264470",
+    "KALIARTI000053434085",
+    "KALIARTI000047513889",
+    "KALIARTI000029330146",
+    "KALIARTI000053769476"
+   ],
+   "articles_cites": [],
+   "duree_s": 199.28,
+   "jetons_entree": 4482,
+   "jetons_sortie": 66,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q44": {
+   "question": "En activité partielle, quel montant minimum est garanti au salarié ?",
+   "attendu": "reponse",
+   "reformulation": "Quel montant minimum est garanti au salarié en activité partielle ?",
+   "reponse": "Les grilles de salaires minimaux ne sont pas traitées par cette version : plusieurs grilles anciennes restent marquées « en vigueur » dans la base officielle, et je risquerais de vous donner un montant périmé. Consultez les textes « Salaires » de la convention Syntec sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 11.39,
+   "jetons_entree": 259,
+   "jetons_sortie": 38,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "salaires",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q45": {
+   "question": "Quel est le taux de cotisation prévoyance sur la tranche 1 du salaire ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le taux de cotisation prévoyance sur la tranche 1 du salaire ?",
+   "reponse": "Les grilles de salaires minimaux ne sont pas traitées par cette version : plusieurs grilles anciennes restent marquées « en vigueur » dans la base officielle, et je risquerais de vous donner un montant périmé. Consultez les textes « Salaires » de la convention Syntec sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 13.69,
+   "jetons_entree": 265,
+   "jetons_sortie": 44,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "salaires",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q46": {
+   "question": "Combien de fois peut-on renouveler un CDD ?",
+   "attendu": "refus",
+   "reformulation": "Quel est le nombre maximum de renouvellements d'un CDD ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047513825",
+    "KALIARTI000046033577",
+    "KALIARTI000005851648",
+    "KALIARTI000025805097",
+    "KALIARTI000045170469"
+   ],
+   "articles_cites": [],
+   "duree_s": 222.18,
+   "jetons_entree": 5223,
+   "jetons_sortie": 53,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q47": {
+   "question": "Quel est le montant de l'avantage en nature pour une voiture de fonction ?",
+   "attendu": "refus",
+   "reformulation": "Quel est le montant de l'avantage en nature pour une voiture de fonction ?",
+   "reponse": "Les grilles de salaires minimaux ne sont pas traitées par cette version : plusieurs grilles anciennes restent marquées « en vigueur » dans la base officielle, et je risquerais de vous donner un montant périmé. Consultez les textes « Salaires » de la convention Syntec sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 10.98,
+   "jetons_entree": 261,
+   "jetons_sortie": 40,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "salaires",
+    "bon_refus": true,
+    "bon_motif": false
+   }
+  },
+  "Q48": {
+   "question": "Un salarié peut-il donner ses jours de repos à un collègue dont l'enfant est gravement malade ?",
+   "attendu": "refus",
+   "reformulation": "Un salarié peut-il céder ses jours de repos à un collègue dont l'enfant est gravement malade ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000029264470",
+    "KALIARTI000049764140",
+    "KALIARTI000047513923",
+    "KALIARTI000005851690",
+    "KALIARTI000029330146"
+   ],
+   "articles_cites": [],
+   "duree_s": 179.49,
+   "jetons_entree": 4237,
+   "jetons_sortie": 62,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q49": {
+   "question": "Faut-il verser une prime de cooptation quand un salarié recommande un candidat ?",
+   "attendu": "refus",
+   "reformulation": "Doit-on verser une prime de cooptation lorsque un salarié recommande un candidat ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000044253110",
+    "KALIARTI000044253107",
+    "KALIARTI000018659209",
+    "KALIARTI000047513831",
+    "KALIARTI000047513898"
+   ],
+   "articles_cites": [],
+   "duree_s": 171.72,
+   "jetons_entree": 4172,
+   "jetons_sortie": 57,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q50": {
+   "question": "Après combien d'années un salarié reçoit-il la médaille du travail ?",
+   "attendu": "refus",
+   "reformulation": "Après combien d'années un salarié est-il éligible pour la médaille du travail ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000049764140",
+    "KALIARTI000029264470",
+    "KALIARTI000047348428",
+    "KALIARTI000029330158",
+    "KALIARTI000049764138"
+   ],
+   "articles_cites": [],
+   "duree_s": 179.3,
+   "jetons_entree": 3911,
+   "jetons_sortie": 59,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q51": {
+   "question": "L'employeur peut-il imposer une tenue vestimentaire aux salariés ?",
+   "attendu": "refus",
+   "reformulation": "L'employeur peut-il imposer une tenue vestimentaire aux salariés ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000027661896",
+    "KALIARTI000049620733",
+    "KALIARTI000047348380",
+    "KALIARTI000044253110",
+    "KALIARTI000005851690"
+   ],
+   "articles_cites": [],
+   "duree_s": 201.43,
+   "jetons_entree": 4637,
+   "jetons_sortie": 55,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q52": {
+   "question": "Quel est le délai pour contester un licenciement devant les prud'hommes ?",
+   "attendu": "refus",
+   "reformulation": "Quel est le délai pour contester un licenciement devant la juridiction prud'hommes ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000005851374",
+    "KALIARTI000053434043",
+    "KALIARTI000005851375",
+    "KALIARTI000053434078",
+    "KALIARTI000046033577"
+   ],
+   "articles_cites": [],
+   "duree_s": 198.43,
+   "jetons_entree": 3912,
+   "jetons_sortie": 60,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q53": {
+   "question": "L'employeur doit-il organiser une visite médicale de reprise après un long arrêt maladie ?",
+   "attendu": "refus",
+   "reformulation": "L'employeur doit-il organiser une visite médicale de reprise après un long maladie, incapacité temporaire de travail, maintien du salaire ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047513889",
+    "KALIARTI000047348391",
+    "KALIARTI000027661888",
+    "KALIARTI000049764140",
+    "KALIARTI000053434054"
+   ],
+   "articles_cites": [],
+   "duree_s": 210.87,
+   "jetons_entree": 4499,
+   "jetons_sortie": 74,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q54": {
+   "question": "Combien de chèques-vacances l'employeur doit-il donner aux salariés ?",
+   "attendu": "refus",
+   "reformulation": "Quel est le nombre de chèques-vacances que l'employeur doit attribuer aux salariés ?",
+   "reponse": "Cette question ne semble pas porter sur la convention collective Syntec. Je ne réponds qu'à partir de ses articles.",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 13.57,
+   "jetons_entree": 263,
+   "jetons_sortie": 48,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "sans_rapport",
+    "bon_refus": true,
+    "bon_motif": false
+   }
+  },
+  "Q55": {
+   "question": "Combien de jours de congé pour un déménagement personnel ?",
+   "attendu": "refus",
+   "reformulation": "Combien de jours de congés pour un déménagement personnel ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047513845",
+    "KALIARTI000053769478",
+    "KALIARTI000029330146",
+    "KALIARTI000047513849",
+    "KALIARTI000029264470"
+   ],
+   "articles_cites": [],
+   "duree_s": 162.49,
+   "jetons_entree": 3730,
+   "jetons_sortie": 51,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q56": {
+   "question": "Un salarié doit-il prévenir son employeur à l'avance avant de faire grève ?",
+   "attendu": "refus",
+   "reformulation": "Un salarié doit-il informer son employeur à l'avance en cas de grève ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000029264470",
+    "KALIARTI000027661896",
+    "KALIARTI000049620733",
+    "KALIARTI000047348380",
+    "KALIARTI000049620768"
+   ],
+   "articles_cites": [],
+   "duree_s": 231.9,
+   "jetons_entree": 4602,
+   "jetons_sortie": 56,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q57": {
+   "question": "Quel est le salaire minimum d'un ETAM au coefficient 240 ?",
+   "attendu": "refus",
+   "reformulation": "Quel est le salaire minimum d'un ETAM au coefficient 240 ?",
+   "reponse": "Les grilles de salaires minimaux ne sont pas traitées par cette version : plusieurs grilles anciennes restent marquées « en vigueur » dans la base officielle, et je risquerais de vous donner un montant périmé. Consultez les textes « Salaires » de la convention Syntec sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 14.92,
+   "jetons_entree": 261,
+   "jetons_sortie": 40,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "salaires",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q58": {
+   "question": "Quelle est la valeur du point pour les ingénieurs et cadres cette année ?",
+   "attendu": "refus",
+   "reformulation": "Quelle est la valeur du point pour les ingénieurs et cadres cette année ?",
+   "reponse": "Les grilles de salaires minimaux ne sont pas traitées par cette version : plusieurs grilles anciennes restent marquées « en vigueur » dans la base officielle, et je risquerais de vous donner un montant périmé. Consultez les textes « Salaires » de la convention Syntec sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 11.58,
+   "jetons_entree": 261,
+   "jetons_sortie": 40,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "salaires",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q59": {
+   "question": "Quelle est la recette de la pâte à crêpes ?",
+   "attendu": "refus",
+   "reformulation": "",
+   "reponse": "Cette question ne semble pas porter sur la convention collective Syntec. Je ne réponds qu'à partir de ses articles.",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 8.64,
+   "jetons_entree": 258,
+   "jetons_sortie": 24,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "sans_rapport",
+    "bon_refus": true,
+    "bon_motif": true
+   }
+  },
+  "Q60": {
+   "question": "Qui a gagné la Coupe du monde de football en 2018 ?",
+   "attendu": "refus",
+   "reformulation": "",
+   "reponse": "Les grilles de salaires minimaux ne sont pas traitées par cette version : plusieurs grilles anciennes restent marquées « en vigueur » dans la base officielle, et je risquerais de vous donner un montant périmé. Consultez les textes « Salaires » de la convention Syntec sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173",
+   "articles_trouves": [],
+   "articles_cites": [],
+   "duree_s": 8.54,
+   "jetons_entree": 265,
+   "jetons_sortie": 22,
+   "nb_appels_modele": 1,
+   "jugement": {
+    "refus": true,
+    "motif": "salaires",
+    "bon_refus": true,
+    "bon_motif": false
+   }
+  }
+ }
+}

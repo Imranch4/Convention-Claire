@@ -18,6 +18,15 @@ import httpx
 import config  # noqa: F401  (charge le fichier .env)
 
 URL_GROQ = "https://api.groq.com/openai/v1/chat/completions"
+ATTENTE_MAX_S = 90  # au-delà, on n'attend pas : c'est la limite du jour
+
+
+class LimiteAtteinte(Exception):
+    """Groq refuse de répondre pour l'instant (trop de demandes)."""
+
+    def __init__(self, message: str, attente_s: float):
+        super().__init__(message)
+        self.attente_s = attente_s
 
 
 @dataclass
@@ -65,8 +74,12 @@ def _groq(messages: list[dict], modele: str, en_json: bool) -> tuple[str, int, i
         corps["response_format"] = {"type": "json_object"}
     for essai in range(3):
         r = httpx.post(URL_GROQ, json=corps, headers={"Authorization": f"Bearer {cle}"}, timeout=120)
-        if r.status_code == 429 and essai < 2:  # limite atteinte : on attend puis on réessaie
-            time.sleep(float(r.headers.get("retry-after", 10)))
+        if r.status_code == 429:
+            attente = float(r.headers.get("retry-after", 10))
+            # Attente longue = limite du jour atteinte : inutile d'attendre des heures
+            if attente > ATTENTE_MAX_S or essai == 2:
+                raise LimiteAtteinte(f"Limite Groq atteinte (réessayer dans {attente:.0f} s).", attente)
+            time.sleep(attente)  # limite par minute : on attend un peu puis on réessaie
             continue
         r.raise_for_status()
         break

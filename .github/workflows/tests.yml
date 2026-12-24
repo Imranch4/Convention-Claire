@@ -1,0 +1,32 @@
+# GitHub Actions : à chaque push (envoi) ou pull request, GitHub lance les tests
+# sur un ordinateur à lui. Il n'a ni la base PostgreSQL, ni Ollama, ni les données
+# KALI, ni de clé : les tests qui en ont besoin sont sautés (« skipped »), les
+# autres utilisent un faux modèle et une fausse recherche.
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v7
+
+      - name: Installer Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Lancer les tests (nettoyage, recherche, masquage, assistant, API, évaluation)
+        run: pytest tests -v -rs

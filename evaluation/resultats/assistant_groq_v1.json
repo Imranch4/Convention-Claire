@@ -1,0 +1,752 @@
+{
+ "essai": {
+  "date": "2026-12-24T13:28:17",
+  "questions_verifiees": true,
+  "fournisseur": "groq",
+  "modele": "openai/gpt-oss-120b",
+  "version": "1",
+  "note": "arrêté volontairement après la découverte du défaut corrigé en version 2"
+ },
+ "questions": {
+  "Q01": {
+   "question": "Quelle est la durée du préavis de démission d'un cadre ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la durée du préavis de démission d'un cadre ?",
+   "reponse": "Le préavis de démission d’un cadre est fixé à trois mois, quel que soit son niveau d’ancienneté. Cette durée s’applique aux ingénieurs et aux cadres, sans distinction d’ancienneté. Elle peut toutefois être modifiée par un accord entre l’employeur et le salarié. [1]",
+   "articles_trouves": [
+    "KALIARTI000047513833",
+    "KALIARTI000047513837",
+    "KALIARTI000045170469",
+    "KALIARTI000005851319",
+    "KALIARTI000005851638"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513833"
+   ],
+   "duree_s": 10.52,
+   "jetons_entree": 2953,
+   "jetons_sortie": 558,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q02": {
+   "question": "Un ETAM avec 1 an d'ancienneté démissionne : combien de temps dure son préavis ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la durée du préavis de démission pour un ETAM justifiant d’une ancienneté d’un an ?",
+   "reponse": "Pour un salarié ETAM ayant moins de 2 ans d’ancienneté, le préavis à respecter en cas de démission est d’un mois [1]. Cette règle s’applique spécifiquement aux ETAM ; les ingénieurs et cadres ont un préavis différent, et des durées particulières existent pour certaines classifications [1]. Le texte précise toutefois que les parties peuvent convenir d’une durée supérieure ou inférieure à celle prévue [1]. Aucun autre élément de la convention n’est nécessaire pour répondre à votre question.",
+   "articles_trouves": [
+    "KALIARTI000047513833",
+    "KALIARTI000046033577",
+    "KALIARTI000047513839",
+    "KALIARTI000047513829",
+    "KALIARTI000047513837"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513833"
+   ],
+   "duree_s": 8.29,
+   "jetons_entree": 3166,
+   "jetons_sortie": 509,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q03": {
+   "question": "Quelle est la durée maximale de la période d'essai d'un cadre ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la durée maximale de la période d'essai d'un cadre ?",
+   "reponse": "La durée maximale de la période d’essai pour un cadre (ou un ingénieur) est de 4 mois. Cette durée s’applique aux salariés classés entre le coefficient 95 et le coefficient 270 de la grille de classification des emplois ingénieurs et cadres. La période d’essai peut être renouvelée, également pour une durée maximale de 4 mois, mais le renouvellement reste exceptionnel et doit être accepté par écrit par le salarié et l’employeur. [1]",
+   "articles_trouves": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825",
+    "KALIARTI000045170469",
+    "KALIARTI000047513902",
+    "KALIARTI000046435282"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513825"
+   ],
+   "duree_s": 8.44,
+   "jetons_entree": 3623,
+   "jetons_sortie": 670,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q04": {
+   "question": "Peut-on renouveler la période d'essai d'un ETAM, et à quelle condition ?",
+   "attendu": "reponse",
+   "reformulation": "Peut-on prolonger la période d'essai d'un salarié ETAM, et sous quelles conditions ?",
+   "reponse": "Oui, la période d’essai d’un salarié ETAM peut être renouvelée, mais uniquement si le renouvellement est prévu de façon explicite dans la proposition d’embauche ou le contrat de travail [1][2].  \nLe nombre de mois possibles dépend du coefficient : pour les ETAM de coefficient 230 (ou 240) à 250 / 355, la période d’essai initiale est de 2 mois maximum et le renouvellement peut également durer 2 mois ; pour les coefficients supérieurs (de 275 à 500), la durée passe à 3 mois maximum, renouvelable également 3 mois [1][2].  \nLe renouvellement reste « exceptionnel » et doit être formalisé par un accord écrit signé à la fois par le salarié et par l’employeur [1][2].",
+   "articles_trouves": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825",
+    "KALIARTI000005851690",
+    "KALIARTI000024464420",
+    "KALIARTI000047513841"
+   ],
+   "articles_cites": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825"
+   ],
+   "duree_s": 8.35,
+   "jetons_entree": 4315,
+   "jetons_sortie": 749,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q05": {
+   "question": "L'employeur met fin à la période d'essai d'un salarié présent depuis 2 mois : quel délai de prévenance doit-il respecter ?",
+   "attendu": "reponse",
+   "reformulation": "Quel préavis l'employeur doit-il respecter pour rompre la période d'essai d'un collaborateur présent depuis deux mois ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825",
+    "KALIARTI000029264470",
+    "KALIARTI000005851690",
+    "KALIARTI000047513833"
+   ],
+   "articles_cites": [],
+   "duree_s": 7.76,
+   "jetons_entree": 2202,
+   "jetons_sortie": 469,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q06": {
+   "question": "À partir de quelle ancienneté un salarié licencié a-t-il droit à l'indemnité de licenciement ?",
+   "attendu": "reponse",
+   "reformulation": "À partir de quelle ancienneté un salarié licencié bénéficie-t-il de l’indemnité de licenciement ?",
+   "reponse": "Selon l’article 4.5 de la convention collective Syntec, tout salarié licencié bénéficie d’une indemnité de licenciement dès qu’il justifie d’au moins 8 mois d’ancienneté ininterrompue dans l’entreprise [2]. Cette règle s’applique à l’ensemble des catégories (ETAM, ingénieurs, cadres) et ne dépend pas de l’ancienneté au‑delà du seuil minimal [2].  \n\nEn revanche, pour les salariés relevant de l’annexe IV « Enquêteurs », l’article 24 prévoit que l’indemnité n’est due qu’à partir de 2 ans d’ancienneté [1].  \n\nAinsi, le droit à l’indemnité de licenciement commence à 8 mois pour la plupart des salariés, mais à 2 ans pour les enquêteurs spécifiquement. Si vous cherchez le calcul du montant, les deux articles le détaillent, mais la question d’ancienneté est couverte comme indiqué.",
+   "articles_trouves": [
+    "KALIARTI000047513843",
+    "KALIARTI000047348387",
+    "KALIARTI000005851322",
+    "KALIARTI000053434111",
+    "KALIARTI000047513839"
+   ],
+   "articles_cites": [
+    "KALIARTI000005851322",
+    "KALIARTI000047513839"
+   ],
+   "duree_s": 8.48,
+   "jetons_entree": 3255,
+   "jetons_sortie": 937,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 5,
+    "bon_article_cite": true,
+    "cite_un_autre_article": true,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q07": {
+   "question": "Comment se calcule l'indemnité de licenciement d'un cadre qui a 5 ans d'ancienneté ?",
+   "attendu": "reponse",
+   "reformulation": "Comment est calculée l'indemnité de licenciement d’un cadre avec 5 ans d’ancienneté professionnelle ?",
+   "reponse": "L’indemnité de licenciement n’est due qu’aux salariés licenciés avec au moins 8 mois d’ancienneté ininterrompue ; votre cadre de 5 ans satisfait donc cette condition [1].  \nPour les ingénieurs et cadres, dès 2 ans d’ancienneté, le calcul est de 1/3 de mois de rémunération par année de présence [1].  \nAinsi, pour 5 ans d’ancienneté, l’indemnité correspond à 5 × 1/3 = 5/3 mois de rémunération [1].  \nLe « mois de rémunération » est défini comme 1/12 du salaire perçu au cours des 12 mois précédant la notification, primes contractuelles incluses, hors heures supplémentaires et indemnités de déplacement [1].  \nL’employeur doit verser le montant le plus élevé entre celui calculé selon ces règles et celui prévu par le Code du travail [1].",
+   "articles_trouves": [
+    "KALIARTI000047513839",
+    "KALIARTI000047513843",
+    "KALIARTI000053434054",
+    "KALIARTI000005851322",
+    "KALIARTI000047513889"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513839"
+   ],
+   "duree_s": 9.22,
+   "jetons_entree": 3132,
+   "jetons_sortie": 962,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q08": {
+   "question": "Pendant son préavis de licenciement, un salarié peut-il s'absenter pour chercher un emploi ?",
+   "attendu": "reponse",
+   "reformulation": "Pendant son préavis de licenciement, le salarié peut-il s'absenter pour rechercher un emploi ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000049764132",
+    "KALIARTI000047513837",
+    "KALIARTI000047348411",
+    "KALIARTI000029264470",
+    "KALIARTI000005851690"
+   ],
+   "articles_cites": [],
+   "duree_s": 8.65,
+   "jetons_entree": 2338,
+   "jetons_sortie": 717,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q09": {
+   "question": "L'employeur peut-il dispenser un salarié d'effectuer son préavis, et doit-il quand même le payer ?",
+   "attendu": "reponse",
+   "reformulation": "L'employeur peut-il exonérer le salarié de l'exécution du préavis tout en maintenant la rémunération ?",
+   "reponse": "Oui, l’employeur peut dispenser le salarié d’exécuter son préavis ; dans ce cas, il doit lui verser une indemnité compensatrice correspondant à la durée du préavis non effectuée, incluant tous les éléments contractuels du salaire [1]. Cette indemnité est due même si le salarié ne travaille pas pendant le préavis, et le contrat prend fin à la date prévue du terme du préavis [1]. Si le salarié quitte son poste pour un nouvel emploi, seule la rémunération du préavis effectivement travaillé reste due [1]. Aucun autre texte de la convention n’est nécessaire pour répondre à la question.",
+   "articles_trouves": [
+    "KALIARTI000047513837",
+    "KALIARTI000027661896",
+    "KALIARTI000029264470",
+    "KALIARTI000049764140",
+    "KALIARTI000005851690"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513837"
+   ],
+   "duree_s": 8.82,
+   "jetons_entree": 2962,
+   "jetons_sortie": 641,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q10": {
+   "question": "Quel préavis doit respecter un salarié qui part à la retraite avec 3 ans d'ancienneté ?",
+   "attendu": "reponse",
+   "reformulation": "Quel préavis doit respecter un salarié mis à la retraite avec trois ans d'ancienneté ?",
+   "reponse": "Le salarié qui quitte volontairement l’entreprise pour prendre sa retraite doit respecter un préavis de 2 mois dès qu’il a plus de 2 ans d’ancienneté. Avec 3 ans d’ancienneté, le préavis applicable est donc de 2 mois. Cette règle figure dans l’article 4.6 de la convention collective Syntec [1]. Aucun autre détail n’est nécessaire pour répondre à votre question.",
+   "articles_trouves": [
+    "KALIARTI000047513841",
+    "KALIARTI000021291205",
+    "KALIARTI000047513833",
+    "KALIARTI000020851801",
+    "KALIARTI000026804520"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513841"
+   ],
+   "duree_s": 9.73,
+   "jetons_entree": 3366,
+   "jetons_sortie": 892,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q11": {
+   "question": "À partir de quel âge l'employeur peut-il mettre un salarié à la retraite sans lui demander son accord ?",
+   "attendu": "reponse",
+   "reformulation": "À partir de quel âge l'employeur peut-il procéder à la mise à la retraite d'un salarié sans son accord ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047513841",
+    "KALIARTI000029264470",
+    "KALIARTI000047348370",
+    "KALIARTI000021291205",
+    "KALIARTI000026804520"
+   ],
+   "articles_cites": [],
+   "duree_s": 8.0,
+   "jetons_entree": 2477,
+   "jetons_sortie": 426,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q12": {
+   "question": "Comment est calculée l'indemnité de départ volontaire à la retraite ?",
+   "attendu": "reponse",
+   "reformulation": "Comment est calculée l'indemnité de départ volontaire à la retraite ?",
+   "reponse": "L’indemnité de départ volontaire à la retraite est calculée en fonction de l’ancienneté du salarié à la date du départ : à 5 ans révolus, elle correspond à 1 mois de salaire, puis s’ajoute 1/5 de mois pour chaque année d’ancienneté supplémentaire au‑delà de la 6ᵉ année [1]. Le « mois de rémunération » correspond à 1/12 de la rémunération perçue pendant les 12 derniers mois précédant la notification de la rupture, en incluant les éléments prévus à l’article 4.5 pour le calcul de l’indemnité de licenciement [1].  \n\nPour les chargés d’enquête intermittents à garantie annuelle, la règle est différente : à 5 ans révolus, 1 mois, puis 1/8 de mois par année supplémentaire à partir de la 1/6 année, avec un plafond de 4 mois, et le mois de rémunération est calculé sans primes, gratifications ni majorations liées aux déplacements ou détachements [2].  \n\nSi la convention ne précise pas d’autres critères (par exemple les éléments exacts de rémunération à retenir), ces informations restent manquantes et devront être complétées par les dispositions de l’article 4.5 ou par la législation applicable.",
+   "articles_trouves": [
+    "KALIARTI000047513843",
+    "KALIARTI000054225671",
+    "KALIARTI000005851325",
+    "KALIARTI000026912334",
+    "KALIARTI000047513839"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513843",
+    "KALIARTI000005851325"
+   ],
+   "duree_s": 9.47,
+   "jetons_entree": 3375,
+   "jetons_sortie": 1181,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": true,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q13": {
+   "question": "Combien de jours de congés payés par an prévoit la convention Syntec ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le nombre de jours de congés payés annuels prévus par la convention collective Syntec ?",
+   "reponse": "La convention Syntec prévoit que chaque salarié ayant au moins un an d’ancienneté à la fin de la période ouvrant droit aux congés bénéficie de **25 jours ouvrés** de congés payés par an, ce qui correspond à **30 jours ouvrables** [1]. Si le salarié n’a pas encore atteint une année complète, le nombre de jours est calculé au prorata sur la base de ces 25 jours ouvrés [1]. En outre, des jours supplémentaires peuvent être accordés en fonction de l’ancienneté (1 jour après 5 ans, 2 jours après 10 ans, etc.) [1]. Aucun autre détail n’est fourni dans les articles fournis.",
+   "articles_trouves": [
+    "KALIARTI000047513845",
+    "KALIARTI000047513853",
+    "KALIARTI000029264470",
+    "KALIARTI000047513849",
+    "KALIARTI000044253082"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513845"
+   ],
+   "duree_s": 8.32,
+   "jetons_entree": 3547,
+   "jetons_sortie": 609,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q14": {
+   "question": "Un salarié a 10 ans d'ancienneté : a-t-il droit à des jours de congés en plus ?",
+   "attendu": "reponse",
+   "reformulation": "Un salarié disposant de 10 ans d'ancienneté bénéficie-t-il de congés payés supplémentaires ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047513845",
+    "KALIARTI000053769476",
+    "KALIARTI000029330146",
+    "KALIARTI000053434111",
+    "KALIARTI000028465393"
+   ],
+   "articles_cites": [],
+   "duree_s": 8.35,
+   "jetons_entree": 2451,
+   "jetons_sortie": 387,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q15": {
+   "question": "Avant quelle date l'employeur doit-il prévenir les salariés de la fermeture de l'entreprise pendant l'été ?",
+   "attendu": "reponse",
+   "reformulation": "Avant quelle date l'employeur doit-il informer les salariés de la fermeture estivale de l'entreprise ?",
+   "reponse": "L’employeur doit informer les salariés de la fermeture totale de l’entreprise pour les congés payés qui se situe entre le 1 mai et le 31 octobre au plus tard le 1 mars de chaque année. Cette règle couvre donc la fermeture « d’été », qui se situe dans cette période. Si la fermeture était prévue en dehors de cette plage (avant le 1 mai ou après le 31 octobre), l’employeur aurait dû prévenir les salariés au moins deux mois avant la date de fermeture. [1]",
+   "articles_trouves": [
+    "KALIARTI000044253082",
+    "KALIARTI000049620733",
+    "KALIARTI000047348380",
+    "KALIARTI000047513831",
+    "KALIARTI000027661896"
+   ],
+   "articles_cites": [
+    "KALIARTI000044253082"
+   ],
+   "duree_s": 8.93,
+   "jetons_entree": 3185,
+   "jetons_sortie": 618,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": false,
+    "juste": false
+   }
+  },
+  "Q16": {
+   "question": "Combien de jours de congé pour un mariage ou un Pacs ?",
+   "attendu": "reponse",
+   "reformulation": "Nombre de jours de congé pour un mariage ou un [MASQUÉ] ?",
+   "reponse": "Pour un mariage ou la conclusion d’un pacte civil de solidarité (Pacs), la convention prévoit une autorisation d’absence exceptionnelle de 4 jours ouvrés, sans réduction de salaire et non déductible des congés payés. Cette disposition s’applique à tous les salariés, sans distinction de catégorie ou d’ancienneté. Aucun autre détail n’est précisé dans l’article concernant des conditions particulières. [1]",
+   "articles_trouves": [
+    "KALIARTI000053769478",
+    "KALIARTI000047513845",
+    "KALIARTI000029264470",
+    "KALIARTI000029330146",
+    "KALIARTI000029330158"
+   ],
+   "articles_cites": [
+    "KALIARTI000053769478"
+   ],
+   "duree_s": 8.57,
+   "jetons_entree": 3420,
+   "jetons_sortie": 582,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q17": {
+   "question": "Combien de jours d'absence pour la naissance d'un enfant ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le nombre de jours d'absence prévus pour le congé de naissance d'un enfant ?",
+   "reponse": "Pour la naissance d’un enfant, le salarié bénéficie de **3 jours ouvrés consécutifs** d’absence exceptionnelle.  \nCes jours peuvent commencer soit le jour même de la naissance, soit le premier jour ouvré qui suit, selon le choix du salarié.  \nIl s’agit d’une autorisation d’absence non déductible des congés payés et sans réduction de salaire.  \n[1]",
+   "articles_trouves": [
+    "KALIARTI000053769478",
+    "KALIARTI000053434111",
+    "KALIARTI000053769476",
+    "KALIARTI000047513845",
+    "KALIARTI000047513853"
+   ],
+   "articles_cites": [
+    "KALIARTI000053769478"
+   ],
+   "duree_s": 9.15,
+   "jetons_entree": 3462,
+   "jetons_sortie": 567,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q18": {
+   "question": "Mon salarié doit garder son enfant malade : a-t-il droit à des jours, et sont-ils payés ?",
+   "attendu": "reponse",
+   "reformulation": "Le salarié a-t-il droit à des congés pour maladie d’un enfant et à leur maintien du salaire ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000047513845",
+    "KALIARTI000053434090",
+    "KALIARTI000053434111",
+    "KALIARTI000047513853",
+    "KALIARTI000029330146"
+   ],
+   "articles_cites": [],
+   "duree_s": 8.3,
+   "jetons_entree": 2470,
+   "jetons_sortie": 488,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q19": {
+   "question": "Que prévoit la convention en cas de décès d'un enfant de moins de 25 ans ?",
+   "attendu": "reponse",
+   "reformulation": "Quelles dispositions prévoit la convention collective Syntec en cas de décès d'un enfant à charge de moins de 25 ans ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000053769478",
+    "KALIARTI000020888386",
+    "KALIARTI000020851801",
+    "KALIARTI000021291205",
+    "KALIARTI000051694824"
+   ],
+   "articles_cites": [],
+   "duree_s": 7.64,
+   "jetons_entree": 2574,
+   "jetons_sortie": 384,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q20": {
+   "question": "Un salarié peut-il prendre un congé sans solde ?",
+   "attendu": "reponse",
+   "reformulation": "Un salarié peut-il bénéficier d’un congé non rémunéré ?",
+   "reponse": "Oui, un salarié peut prendre un congé sans solde, mais seulement si l’employeur l’accepte à sa demande.  \nL’accord doit être formalisé par une notification écrite précisant les modalités d’application et de fin du congé.  \nPendant ce congé, le contrat de travail est suspendu, ce qui signifie que le salarié n’est plus lié aux obligations et aux rémunérations habituelles.  \nÀ l’issue du congé, le salarié retrouve l’ensemble de ses droits et avantages acquis avant le départ. [1]",
+   "articles_trouves": [
+    "KALIARTI000018659221",
+    "KALIARTI000047513845",
+    "KALIARTI000047513863",
+    "KALIARTI000029264470",
+    "KALIARTI000005851690"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513863"
+   ],
+   "duree_s": 8.38,
+   "jetons_entree": 2737,
+   "jetons_sortie": 554,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q21": {
+   "question": "Combien d'heures supplémentaires un ETAM peut-il faire par an ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le nombre d'heures supplémentaires qu'un salarié ETAM peut effectuer par an ?",
+   "reponse": "Un salarié de catégorie ETAM dispose d’un contingent annuel de **130 heures supplémentaires**.  \nCe contingent correspond au nombre d’heures que l’employeur peut demander ou que le salarié peut accepter dans le cadre de l’aménagement du temps de travail sur l’année.  \nIl s’agit d’une limite prévue par la convention collective, au‑delà de laquelle aucune heure supplémentaire n’est prévue par cet article.  \n[1]",
+   "articles_trouves": [
+    "KALIARTI000005851644",
+    "KALIARTI000047513868",
+    "KALIARTI000046435282",
+    "KALIARTI000047513825",
+    "KALIARTI000018659221"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513868"
+   ],
+   "duree_s": 8.48,
+   "jetons_entree": 3074,
+   "jetons_sortie": 531,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 2,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q22": {
+   "question": "Comment est payé un dimanche travaillé de façon exceptionnelle ?",
+   "attendu": "reponse",
+   "reformulation": "Quel est le mode de rémunération du travail dominical exceptionnel ?",
+   "reponse": "Le travail du dimanche, même exceptionnel, n’est autorisé que pour la préparation, le montage, le déroulement ou le démontage d’une manifestation ; il doit être rémunéré avec une majoration de 25 % sur le salaire horaire de base, cette majoration s’ajoutant aux éventuelles majorations d’heures supplémentaires [1][2].  \n\nCette majoration de 25 % est appliquée quel que soit le nombre d’heures effectuées le dimanche, mais son versement dépend des avantages particuliers déjà prévus par l’entreprise pour le travail du dimanche et soumis à cotisations sociales [1][2].  \n\nPour les salariés classés ETAM et cadres, le travail du dimanche (et les jours fériés) doit en plus garantir une rémunération mensuelle brute d’au moins 1,25 % du salaire minimum hiérarchique correspondant à leur classification [1][2].  \n\nSi l’entreprise a d’autres dispositions (primes, repos compensateur, etc.) elles seront prises en compte pour déterminer le montant final, mais les articles fournis ne précisent pas le calcul exact — il manque donc le détail du mode de calcul de la rémunération totale [1][2].",
+   "articles_trouves": [
+    "KALIARTI000047513923",
+    "KALIARTI000046435282",
+    "KALIARTI000046033539",
+    "KALIARTI000018659221",
+    "KALIARTI000047006882"
+   ],
+   "articles_cites": [
+    "KALIARTI000046435282",
+    "KALIARTI000046033539"
+   ],
+   "duree_s": 9.15,
+   "jetons_entree": 3797,
+   "jetons_sortie": 861,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": true,
+    "element_present": false,
+    "refus_a_tort": false,
+    "juste": false
+   }
+  },
+  "Q23": {
+   "question": "Quelle majoration pour un ETAM qui travaille habituellement la nuit ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle majoration de la rémunération s’applique à un ETAM effectuant habituellement du travail de nuit ?",
+   "reponse": "Pour un salarié ETAM dont le travail est habituel de nuit, les heures effectuées entre 21 h et 7 h sont majorées de 25 % sur le taux horaire du salaire minimal hiérarchique, à condition que ces heures soient regroupées en une période d’au moins 6 heures consécutives. Cette majoration ne s’applique que si l’entreprise a conclu un accord prévoyant le travail de nuit conformément aux dispositions légales (article L. 3122‑15 ou autorisation de l’inspection du travail). Les avantages déjà accordés au titre du travail de nuit sont pris en compte pour déterminer le versement de la majoration, et ils restent soumis à cotisations sociales. [1]",
+   "articles_trouves": [
+    "KALIARTI000047513878",
+    "KALIARTI000047513923",
+    "KALIARTI000005851588",
+    "KALIARTI000047006882",
+    "KALIARTI000047652035"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513878"
+   ],
+   "duree_s": 8.87,
+   "jetons_entree": 3081,
+   "jetons_sortie": 755,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q24": {
+   "question": "Qu'est-ce que la prime de vacances et combien représente-t-elle ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la définition de la prime de vacances et quel est son montant ?",
+   "reponse": "La prime de vacances est une gratification versée chaque année à l’ensemble des salariés de l’entreprise, financée par une réserve prévue à cet effet.  \nL’employeur doit mettre de côté chaque année **au moins 10 %** de la masse globale des indemnités de congés payés acquises pour pouvoir la distribuer sous forme de prime de vacances [1].  \nLe montant global ainsi constitué représente donc **10 %** des indemnités de congés payés, et il peut être réparti de façon égalitaire, au prorata du salaire (éventuellement majoré pour les enfants à charge), ou selon d’autres modalités prévues par l’entreprise [1].  \nToute prime ou gratification versée en cours d’année peut être considérée comme prime de vacances à condition d’atteindre ce seuil de 10 % et d’être partiellement versée entre le 1 mai et le 31 octobre [1].",
+   "articles_trouves": [
+    "KALIARTI000044253107",
+    "KALIARTI000049306379",
+    "KALIARTI000047513858",
+    "KALIARTI000046052535",
+    "KALIARTI000028465400"
+   ],
+   "articles_cites": [
+    "KALIARTI000044253107"
+   ],
+   "duree_s": 9.51,
+   "jetons_entree": 2845,
+   "jetons_sortie": 945,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q25": {
+   "question": "Un 13e mois peut-il remplacer la prime de vacances ?",
+   "attendu": "reponse",
+   "reformulation": "Le treizième mois peut-il remplacer la prime de vacances ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000044253107",
+    "KALIARTI000046033577",
+    "KALIARTI000047513825",
+    "KALIARTI000047513851",
+    "KALIARTI000005851690"
+   ],
+   "articles_cites": [],
+   "duree_s": 8.24,
+   "jetons_entree": 2385,
+   "jetons_sortie": 316,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": 1,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  }
+ }
+}

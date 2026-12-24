@@ -39,7 +39,11 @@ from masquage import masquer  # noqa: E402
 AVERTISSEMENT = "Cet outil ne remplace pas un conseil juridique."
 LIEN_SYNTEC = "https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635173"
 NB_ARTICLES = 5  # articles donnés au modèle pour vérifier
-TAILLE_EXTRAIT_VERIF = 1200  # caractères de chaque extrait lus pour vérifier
+# Version 1 : l'étape « vérifier » ne lisait que 1 200 caractères par extrait. L'évaluation
+# (étape 9) a montré des refus à tort : la règle était plus loin dans l'article.
+# Version 2 : elle lit l'extrait entier (3 000 caractères au plus, voir nettoyage.decouper).
+VERSION = "2"
+TAILLE_EXTRAIT_VERIF = None  # None = extrait entier
 
 # ------------------------------------------------------------------
 # Les consignes données au modèle
@@ -88,6 +92,7 @@ class Etat(TypedDict, total=False):
     refus: bool
     motif: str | None
     sources: list
+    articles_cites: list         # articles vraiment cités [n] dans la réponse
     avertissements: list
     etapes: list                 # [{nom, duree_s, jetons_entree, jetons_sortie}]
 
@@ -176,7 +181,7 @@ def _source_et_avertissements(retenus_res: list, cites: list[int]) -> tuple[list
     sources, avertissements = [], []
     for n in cites:
         r = retenus_res[n - 1]
-        sources.append({"n": n, "nom": r.nom, "texte": r.texte_titre, "sections": r.sections,
+        sources.append({"n": n, "article_id": r.article_id, "nom": r.nom, "texte": r.texte_titre, "sections": r.sections,
                         "url": r.url, "etendu": r.etendu,
                         "date_fin": None if r.date_fin.year >= 2999 else r.date_fin.isoformat()})
         if r.etendu is False:
@@ -200,6 +205,7 @@ def etape_repondre(etat: Etat) -> Etat:
     if not cites:
         avertissements.append("La réponse ne cite pas d'article précis : lisez les articles ci-dessous.")
     return {"reponse": rep.texte, "refus": False, "motif": None, "sources": sources,
+            "articles_cites": [retenus_res[n - 1].article_id for n in cites],
             "avertissements": avertissements, "etapes": _noter(etat, "répondre", debut, rep)}
 
 
@@ -223,7 +229,7 @@ def etape_refuser(etat: Etat) -> Etat:
     if motif == "insuffisant":
         # On montre quand même les articles les plus proches, pour que l'utilisatrice vérifie
         for i, r in enumerate(etat.get("resultats", [])[:3], start=1):
-            sources.append({"n": i, "nom": r.nom, "texte": r.texte_titre, "sections": r.sections,
+            sources.append({"n": i, "article_id": r.article_id, "nom": r.nom, "texte": r.texte_titre, "sections": r.sections,
                             "url": r.url, "etendu": r.etendu, "date_fin": None})
     return {"reponse": MESSAGES_REFUS[motif], "refus": True, "motif": motif, "sources": sources,
             "avertissements": [], "etapes": _noter(etat, "refuser", debut)}
@@ -286,6 +292,7 @@ def demander(question: str, type_recherche: str = "hybride") -> dict:
         "refus": etat["refus"],
         "motif": etat.get("motif"),
         "sources": etat.get("sources", []),
+        "articles_cites": etat.get("articles_cites", []),
         "avertissements": etat.get("avertissements", []),
         "avertissement_juridique": AVERTISSEMENT,
         "source_donnees": f"Textes : DILA, base KALI, Licence Ouverte. Données à jour au {date_donnees() or '?'}.",

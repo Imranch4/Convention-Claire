@@ -1,0 +1,283 @@
+{
+ "essai": {
+  "date": "2026-12-24T13:41:11",
+  "questions_verifiees": true,
+  "fournisseur": "groq",
+  "modele": "openai/gpt-oss-120b",
+  "version": "2"
+ },
+ "questions": {
+  "Q01": {
+   "question": "Quelle est la durée du préavis de démission d'un cadre ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la durée du préavis de démission d'un cadre ?",
+   "reponse": "Le préavis de démission d’un cadre est fixé à trois mois. Cette durée s’applique aux ingénieurs et cadres, quelle que soit leur ancienneté. Elle provient de l’article 4.2 de la convention collective Syntec [1]. Une durée différente peut être prévue par un accord entre l’employeur et le salarié [1]. Si le salarié était dans une autre catégorie (ETAM), les durées seraient différentes, mais cela ne concerne pas les cadres [1].",
+   "articles_trouves": [
+    "KALIARTI000047513833",
+    "KALIARTI000047513837",
+    "KALIARTI000045170469",
+    "KALIARTI000005851319",
+    "KALIARTI000005851638"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513833"
+   ],
+   "duree_s": 12.7,
+   "jetons_entree": 4591,
+   "jetons_sortie": 600,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q02": {
+   "question": "Un ETAM avec 1 an d'ancienneté démissionne : combien de temps dure son préavis ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la durée du préavis de démission d’un salarié ETAM justifiant d’une année d’ancienneté ?",
+   "reponse": "Pour un salarié ETAM ayant moins de 2 ans d’ancienneté, le préavis à respecter en cas de démission est d’un mois [1]. Cette règle s’applique spécifiquement aux ETAM ; les ingénieurs et cadres ont un préavis différent, et des durées particulières existent pour certaines classifications [1]. Le texte précise toutefois que les parties peuvent convenir d’une durée supérieure ou inférieure à celle prévue [1]. Aucun autre élément de la convention n’est nécessaire pour répondre à votre question.",
+   "articles_trouves": [
+    "KALIARTI000047513833",
+    "KALIARTI000046033577",
+    "KALIARTI000047513825",
+    "KALIARTI000047513839",
+    "KALIARTI000005851591"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513833"
+   ],
+   "duree_s": 11.83,
+   "jetons_entree": 4985,
+   "jetons_sortie": 530,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q03": {
+   "question": "Quelle est la durée maximale de la période d'essai d'un cadre ?",
+   "attendu": "reponse",
+   "reformulation": "Quelle est la durée maximale de la période d'essai d'un cadre ?",
+   "reponse": "Pour les cadres (coefficients 95 à 270 de la grille de classification), la période d’essai est fixée à **4 mois maximum** ; elle peut être renouvelée une fois, également pour **4 mois maximum** [1][2].  \nLe renouvellement reste exceptionnel et doit être formalisé par un accord écrit entre le salarié et l’employeur [1][2].  \nCette règle s’applique uniquement aux emplois classés « ingénieurs et cadres » [1][2].  \nSi vous avez besoin d’informations complémentaires (par exemple les délais de prévenance), les articles fournis les détaillent, mais la durée maximale elle‑même est bien de 4 mois.",
+   "articles_trouves": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825",
+    "KALIARTI000045170469",
+    "KALIARTI000047513902",
+    "KALIARTI000046435282"
+   ],
+   "articles_cites": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825"
+   ],
+   "duree_s": 8.27,
+   "jetons_entree": 6521,
+   "jetons_sortie": 661,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q04": {
+   "question": "Peut-on renouveler la période d'essai d'un ETAM, et à quelle condition ?",
+   "attendu": "reponse",
+   "reformulation": "Peut-on prolonger la période d'essai d'un salarié ETAM, et sous quelles conditions ?",
+   "reponse": "Oui, la période d’essai d’un salarié ETAM peut être renouvelée, mais uniquement si le renouvellement est prévu explicitement dans la proposition d’embauche ou le contrat de travail [1][2].  \nLe renouvellement est limité à la même durée que la période initiale : 2 mois maximum pour les coefficients 230‑250 (ou 240‑250 selon l’avenant 2) et 3 mois maximum pour les coefficients 275‑500 [1][2].  \nIl s’agit d’une mesure exceptionnelle qui doit être formalisée par un accord écrit signé à la fois par le salarié et par l’employeur [1][2].  \nSi ces conditions ne sont pas respectées, le renouvellement n’est pas valable.",
+   "articles_trouves": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825",
+    "KALIARTI000005851690",
+    "KALIARTI000024464420",
+    "KALIARTI000047513841"
+   ],
+   "articles_cites": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825"
+   ],
+   "duree_s": 8.64,
+   "jetons_entree": 5953,
+   "jetons_sortie": 758,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q05": {
+   "question": "L'employeur met fin à la période d'essai d'un salarié présent depuis 2 mois : quel délai de prévenance doit-il respecter ?",
+   "attendu": "reponse",
+   "reformulation": "Quel préavis l'employeur doit-il respecter pour rompre la période d'essai d'un salarié présent depuis deux mois ?",
+   "reponse": "L’employeur doit respecter un délai de prévenance de **2 semaines** lorsqu’il rompt la période d’essai d’un salarié présent depuis 2 mois, c’est‑à‑dire dans la tranche « au‑delà d’1 mois et jusqu’à 3 mois » du tableau des délais de prévenance. Ce délai s’applique quel que soit le coefficient ou la catégorie du salarié, dès lors que la période d’essai a bien été prévue dans le contrat. Si, à la date de notification, l’employeur ne peut pas respecter ce délai, il doit verser une indemnité compensatrice correspondant aux salaires et avantages que le salarié aurait perçus pendant le préavis. [1][2]",
+   "articles_trouves": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825",
+    "KALIARTI000029264470",
+    "KALIARTI000005851690",
+    "KALIARTI000047513833"
+   ],
+   "articles_cites": [
+    "KALIARTI000046033577",
+    "KALIARTI000047513825"
+   ],
+   "duree_s": 8.76,
+   "jetons_entree": 6335,
+   "jetons_sortie": 672,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q06": {
+   "question": "À partir de quelle ancienneté un salarié licencié a-t-il droit à l'indemnité de licenciement ?",
+   "attendu": "reponse",
+   "reformulation": "À partir de quelle ancienneté un salarié licencié bénéficie-t-il de l’indemnité de licenciement ?",
+   "reponse": "En règle générale, la convention collective Syntec prévoit que tout salarié licencié a droit à une indemnité de licenciement dès qu’il justifie d’au moins 8 mois d’ancienneté ininterrompue dans l’entreprise [2]. Cette condition s’applique à l’ensemble des salariés, quel que soit leur statut, sauf mention contraire.  \n\nPour les enquêteurs (chargés d’enquête intermittents à garantie annuelle), l’indemnité de licenciement n’est due qu’à partir de 2 ans d’ancienneté dans l’entreprise [1].  \n\nAinsi, la règle dépend de la catégorie : 8 mois pour les salariés couverts par l’article 4.5, et 2 ans pour les enquêteurs visés par l’article 24.  \n\nLes articles fournis ne précisent pas d’autres seuils spécifiques à d’autres catégories (par ex. cadres, ingénieurs) ; ils ne donnent que les informations ci‑dessus.",
+   "articles_trouves": [
+    "KALIARTI000047513843",
+    "KALIARTI000047348387",
+    "KALIARTI000005851322",
+    "KALIARTI000053434111",
+    "KALIARTI000047513839"
+   ],
+   "articles_cites": [
+    "KALIARTI000005851322",
+    "KALIARTI000047513839"
+   ],
+   "duree_s": 16.97,
+   "jetons_entree": 3982,
+   "jetons_sortie": 1027,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 5,
+    "bon_article_cite": true,
+    "cite_un_autre_article": true,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q07": {
+   "question": "Comment se calcule l'indemnité de licenciement d'un cadre qui a 5 ans d'ancienneté ?",
+   "attendu": "reponse",
+   "reformulation": "Comment est calculée l’indemnité de licenciement d’un cadre avec 5 ans d’ancienneté professionnelle ?",
+   "reponse": "L’indemnité de licenciement n’est due que si le cadre justifie au moins 8 mois d’ancienneté ininterrompue, ce qui est le cas ici [1].  \nPour un cadre, dès que l’ancienneté atteint 2 ans, l’indemnité s’élève à 1/3 de mois de rémunération par année de présence [1].  \nAvec 5 ans d’ancienneté, le cadre bénéficie donc de 5 × 1/3 = 5/3 mois de rémunération, calculés au prorata si l’une des années n’est pas complète [1].  \nLe « mois de rémunération » correspond à 1/12 de la rémunération totale perçue au cours des 12 mois précédant la notification du licenciement, primes incluses mais hors heures supplémentaires et indemnités de déplacement [1].  \nLe montant final sera le plus élevé entre ce calcul et celui prévu par le Code du travail ; le détail exact dépend du salaire du cadre, information qui n’est pas fournie dans l’article [1].",
+   "articles_trouves": [
+    "KALIARTI000047513839",
+    "KALIARTI000047513843",
+    "KALIARTI000053434054",
+    "KALIARTI000005851322",
+    "KALIARTI000047513889"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513839"
+   ],
+   "duree_s": 8.74,
+   "jetons_entree": 3983,
+   "jetons_sortie": 807,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  },
+  "Q08": {
+   "question": "Pendant son préavis de licenciement, un salarié peut-il s'absenter pour chercher un emploi ?",
+   "attendu": "reponse",
+   "reformulation": "Pendant son préavis de licenciement, le salarié peut-il s'absenter pour rechercher un emploi ?",
+   "reponse": "Je n'ai pas trouvé la réponse dans la convention collective Syntec. La règle se trouve peut-être dans le Code du travail, dans un accord de votre entreprise ou dans le contrat de travail.",
+   "articles_trouves": [
+    "KALIARTI000049764132",
+    "KALIARTI000047513837",
+    "KALIARTI000047348411",
+    "KALIARTI000029264470",
+    "KALIARTI000005851690"
+   ],
+   "articles_cites": [],
+   "duree_s": 8.06,
+   "jetons_entree": 3640,
+   "jetons_sortie": 562,
+   "nb_appels_modele": 2,
+   "jugement": {
+    "refus": true,
+    "motif": "insuffisant",
+    "rang_article_trouve": null,
+    "bon_article_cite": false,
+    "cite_un_autre_article": false,
+    "element_present": false,
+    "refus_a_tort": true,
+    "juste": false
+   }
+  },
+  "Q09": {
+   "question": "L'employeur peut-il dispenser un salarié d'effectuer son préavis, et doit-il quand même le payer ?",
+   "attendu": "reponse",
+   "reformulation": "L'employeur peut-il exonérer le salarié de l'exécution du préavis tout en maintenant la rémunération ?",
+   "reponse": "Oui, l’employeur peut dispenser le salarié d’exécuter son préavis ; dans ce cas il doit lui verser une indemnité compensatrice correspondant à la période de préavis non effectuée [1]. Cette indemnité est égale à la rémunération que le salarié aurait perçue pendant le préavis restant, incluant tous les éléments contractuels du salaire [1]. La dispense n’influence pas la date de fin du contrat : le contrat prend fin à l’issue du préavis, même s’il n’a pas été travaillé [1]. Si le salarié quitte son poste pour un nouvel emploi, il ne perçoit que la rémunération du préavis effectivement travaillé [1]. Aucun autre texte de la convention n’est fourni pour préciser d’éventuelles conditions supplémentaires.",
+   "articles_trouves": [
+    "KALIARTI000047513837",
+    "KALIARTI000027661896",
+    "KALIARTI000029264470",
+    "KALIARTI000049764140",
+    "KALIARTI000005851690"
+   ],
+   "articles_cites": [
+    "KALIARTI000047513837"
+   ],
+   "duree_s": 8.69,
+   "jetons_entree": 4307,
+   "jetons_sortie": 692,
+   "nb_appels_modele": 3,
+   "jugement": {
+    "refus": false,
+    "motif": null,
+    "rang_article_trouve": 1,
+    "bon_article_cite": true,
+    "cite_un_autre_article": false,
+    "element_present": true,
+    "refus_a_tort": false,
+    "juste": true
+   }
+  }
+ }
+}

@@ -1,0 +1,820 @@
+[
+ {
+  "id": "Q01",
+  "question": "Quelle est la durée du préavis de démission d'un cadre ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513833"
+  ],
+  "extrait": "pour les ingénieurs et cadres : 3 mois",
+  "elements": [
+   "3 mois",
+   "trois mois"
+  ],
+  "reponse_attendue": "3 mois (art. 4.2), sauf accord différent entre les parties.",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q02",
+  "question": "Un ETAM avec 1 an d'ancienneté démissionne : combien de temps dure son préavis ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513833"
+  ],
+  "extrait": "de moins de 2 ans d'ancienneté : 1 mois",
+  "elements": [
+   "1 mois",
+   "un mois"
+  ],
+  "reponse_attendue": "1 mois (art. 4.2) pour un ETAM de moins de 2 ans d'ancienneté (2 mois s'il est au coefficient 400, 450 ou 500).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q03",
+  "question": "Quelle est la durée maximale de la période d'essai d'un cadre ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513825"
+  ],
+  "extrait": "la période d'essai est de 4 mois maximum",
+  "elements": [
+   "4 mois",
+   "quatre mois"
+  ],
+  "reponse_attendue": "4 mois maximum, renouvelable une fois 4 mois (art. 3.4).",
+  "aussi_acceptes": [
+   "KALIARTI000046033577"
+  ]
+ },
+ {
+  "id": "Q04",
+  "question": "Peut-on renouveler la période d'essai d'un ETAM, et à quelle condition ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513825"
+  ],
+  "extrait": "Le renouvellement de la période d'essai est exceptionnel et doit faire l'objet d'un accord écrit du salarié et de l'employeur",
+  "elements": [
+   "accord écrit"
+  ],
+  "reponse_attendue": "Oui, de façon exceptionnelle, avec l'accord écrit du salarié et de l'employeur, et seulement si c'est prévu dans le contrat (art. 3.4).",
+  "aussi_acceptes": [
+   "KALIARTI000046033577"
+  ]
+ },
+ {
+  "id": "Q05",
+  "question": "L'employeur met fin à la période d'essai d'un salarié présent depuis 2 mois : quel délai de prévenance doit-il respecter ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513825"
+  ],
+  "extrait": "Au-delà d'1 mois et jusqu'à 3 mois | 2 semaines",
+  "elements": [
+   "2 semaines",
+   "deux semaines"
+  ],
+  "reponse_attendue": "2 semaines (art. 3.4).",
+  "aussi_acceptes": [
+   "KALIARTI000046033577"
+  ]
+ },
+ {
+  "id": "Q06",
+  "question": "À partir de quelle ancienneté un salarié licencié a-t-il droit à l'indemnité de licenciement ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513839"
+  ],
+  "extrait": "justifiant d'au moins 8 mois d'ancienneté ininterrompue une indemnité de licenciement",
+  "elements": [
+   "8 mois",
+   "huit mois"
+  ],
+  "reponse_attendue": "8 mois d'ancienneté ininterrompue, sauf faute grave ou lourde (art. 4.5).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q07",
+  "question": "Comment se calcule l'indemnité de licenciement d'un cadre qui a 5 ans d'ancienneté ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513839"
+  ],
+  "extrait": "pour une ancienneté égale ou supérieure à 2 ans : 1/3 de mois pour chaque année de présence",
+  "elements": [
+   "1/3",
+   "un tiers",
+   "tiers de mois"
+  ],
+  "reponse_attendue": "1/3 de mois par année de présence (cadre avec 2 ans ou plus), le mois = 1/12 des 12 derniers mois ; on garde le montant le plus élevé entre la convention et le Code du travail (art. 4.5).",
+  "aussi_acceptes": [
+   "KALIARTI000047006948"
+  ]
+ },
+ {
+  "id": "Q08",
+  "question": "Pendant son préavis de licenciement, un salarié peut-il s'absenter pour chercher un emploi ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513835"
+  ],
+  "extrait": "pendant 6 jours ouvrés par mois",
+  "elements": [
+   "6 jours",
+   "six jours"
+  ],
+  "reponse_attendue": "Oui, 6 jours ouvrés par mois, sans baisse de salaire en cas de licenciement (art. 4.3).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q09",
+  "question": "L'employeur peut-il dispenser un salarié d'effectuer son préavis, et doit-il quand même le payer ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513837"
+  ],
+  "extrait": "L'employeur peut dispenser le salarié de l'exécution du préavis. Dans ce cas, une indemnité compensatrice de préavis pour la période de préavis non effectuée est due",
+  "elements": [
+   "indemnité compensatrice"
+  ],
+  "reponse_attendue": "Oui, mais il doit verser une indemnité compensatrice pour le préavis non effectué (art. 4.4).",
+  "aussi_acceptes": [
+   "KALIARTI000047006946"
+  ]
+ },
+ {
+  "id": "Q10",
+  "question": "Quel préavis doit respecter un salarié qui part à la retraite avec 3 ans d'ancienneté ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513841"
+  ],
+  "extrait": "à compter de 2 ans d'ancienneté : 2 mois",
+  "elements": [
+   "2 mois",
+   "deux mois"
+  ],
+  "reponse_attendue": "2 mois (art. 4.6).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q11",
+  "question": "À partir de quel âge l'employeur peut-il mettre un salarié à la retraite sans lui demander son accord ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513841"
+  ],
+  "extrait": "procédant à la mise à la retraite de salariés âgés de 70 ans ou plus",
+  "elements": [
+   "70 ans"
+  ],
+  "reponse_attendue": "70 ans, avec un préavis de 4 mois ; entre 65 et 69 ans il faut l'accord écrit du salarié (art. 4.6).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q12",
+  "question": "Comment est calculée l'indemnité de départ volontaire à la retraite ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513843"
+  ],
+  "extrait": "1/5 de mois par année d'ancienneté supplémentaire à compter de la 6e année d'ancienneté",
+  "elements": [
+   "1/5",
+   "un cinquième",
+   "cinquième"
+  ],
+  "reponse_attendue": "1 mois à 5 ans d'ancienneté, puis 1/5 de mois par année à partir de la 6e année (art. 4.8).",
+  "aussi_acceptes": [
+   "KALIARTI000047006953"
+  ]
+ },
+ {
+  "id": "Q13",
+  "question": "Combien de jours de congés payés par an prévoit la convention Syntec ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513845"
+  ],
+  "extrait": "a droit à 25 jours ouvrés de congés payés (correspondant à 30 jours ouvrables)",
+  "elements": [
+   "25 jours",
+   "30 jours ouvrables"
+  ],
+  "reponse_attendue": "25 jours ouvrés (30 jours ouvrables) pour 1 an de présence (art. 5.1).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q14",
+  "question": "Un salarié a 10 ans d'ancienneté : a-t-il droit à des jours de congés en plus ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513845"
+  ],
+  "extrait": "après une période de 10 années d'ancienneté : 2 jours ouvrés supplémentaires",
+  "elements": [
+   "2 jours",
+   "deux jours"
+  ],
+  "reponse_attendue": "Oui, 2 jours ouvrés supplémentaires (art. 5.1).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q15",
+  "question": "Avant quelle date l'employeur doit-il prévenir les salariés de la fermeture de l'entreprise pendant l'été ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000044253082"
+  ],
+  "extrait": "la date de fermeture doit être portée à la connaissance des salariés au plus tard le 1er mars de chaque année",
+  "elements": [
+   "1er mars"
+  ],
+  "reponse_attendue": "Au plus tard le 1er mars, après consultation du CSE s'il existe (art. 5.4).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q16",
+  "question": "Combien de jours de congé pour un mariage ou un Pacs ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000053769478"
+  ],
+  "extrait": "mariage ou pacte civil de solidarité (Pacs) : 4 jours ouvrés",
+  "elements": [
+   "4 jours",
+   "quatre jours"
+  ],
+  "reponse_attendue": "4 jours ouvrés, sans baisse de salaire (art. 5.7).",
+  "aussi_acceptes": [
+   "KALIARTI000053434112"
+  ]
+ },
+ {
+  "id": "Q17",
+  "question": "Combien de jours d'absence pour la naissance d'un enfant ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000053769478"
+  ],
+  "extrait": "naissance : 3 jours ouvrés consécutifs",
+  "elements": [
+   "3 jours",
+   "trois jours"
+  ],
+  "reponse_attendue": "3 jours ouvrés consécutifs (art. 5.7).",
+  "aussi_acceptes": [
+   "KALIARTI000053434112"
+  ]
+ },
+ {
+  "id": "Q18",
+  "question": "Mon salarié doit garder son enfant malade : a-t-il droit à des jours, et sont-ils payés ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000053769478"
+  ],
+  "extrait": "3 jours ouvrables non rémunérés",
+  "elements": [
+   "non rémunérés",
+   "pas rémunérés",
+   "non payés",
+   "pas payés"
+  ],
+  "reponse_attendue": "3 jours ouvrables non rémunérés (5 si l'enfant a moins d'un an ou s'il a 3 enfants de moins de 16 ans), avec certificat médical (art. 5.7).",
+  "aussi_acceptes": [
+   "KALIARTI000053434112"
+  ]
+ },
+ {
+  "id": "Q19",
+  "question": "Que prévoit la convention en cas de décès d'un enfant de moins de 25 ans ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000053769478"
+  ],
+  "extrait": "enfant ou personne à la charge effective et permanente âgé de moins de 25 ans : 14 jours ouvrés",
+  "elements": [
+   "14 jours",
+   "quatorze jours"
+  ],
+  "reponse_attendue": "14 jours ouvrés, plus un congé de deuil de 8 jours ouvrables (art. 5.7).",
+  "aussi_acceptes": [
+   "KALIARTI000053434112"
+  ]
+ },
+ {
+  "id": "Q20",
+  "question": "Un salarié peut-il prendre un congé sans solde ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513863"
+  ],
+  "extrait": "Le congé sans solde entraîne la suspension des effets du contrat de travail",
+  "elements": [
+   "suspension",
+   "suspend"
+  ],
+  "reponse_attendue": "Oui, si l'employeur l'accorde ; le contrat est suspendu et le salarié retrouve ensuite ses droits (art. 5.9).",
+  "aussi_acceptes": [
+   "KALIARTI000005851316",
+   "KALIARTI000018659221",
+   "KALIARTI000047006966"
+  ]
+ },
+ {
+  "id": "Q21",
+  "question": "Combien d'heures supplémentaires un ETAM peut-il faire par an ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513868"
+  ],
+  "extrait": "Il est prévu un contingent annuel de 130 heures supplémentaires",
+  "elements": [
+   "130 heures"
+  ],
+  "reponse_attendue": "Contingent annuel de 130 heures pour les ETAM (art. 6.2).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q22",
+  "question": "Comment est payé un dimanche travaillé de façon exceptionnelle ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513923"
+  ],
+  "extrait": "rémunérées avec une majoration de 100 %",
+  "elements": [
+   "100 %",
+   "100%"
+  ],
+  "reponse_attendue": "Majoration de 100 % (art. 6.3) ; travail habituel à partir du 16e dimanche ou jour férié : 25 %.",
+  "aussi_acceptes": [
+   "KALIARTI000047348462"
+  ]
+ },
+ {
+  "id": "Q23",
+  "question": "Quelle majoration pour un ETAM qui travaille habituellement la nuit ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513878"
+  ],
+  "extrait": "bénéficient d'une majoration de 25 %",
+  "elements": [
+   "25 %",
+   "25%"
+  ],
+  "reponse_attendue": "25 % du taux horaire du salaire minimal hiérarchique, pour une période d'au moins 6 heures entre 21 h et 7 h (art. 6.4).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q24",
+  "question": "Qu'est-ce que la prime de vacances et combien représente-t-elle ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000044253107"
+  ],
+  "extrait": "au moins 10 % de la masse globale des indemnités de congés payés",
+  "elements": [
+   "10 %",
+   "10%"
+  ],
+  "reponse_attendue": "Au moins 10 % de la masse globale des indemnités de congés payés, répartie entre tous les salariés (art. 7.3).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q25",
+  "question": "Un 13e mois peut-il remplacer la prime de vacances ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000044253107"
+  ],
+  "extrait": "En revanche, ne peuvent se substituer au paiement de la prime de vacances :",
+  "elements": [
+   "ne peu",
+   "non"
+  ],
+  "reponse_attendue": "Non, un 13e mois ne peut pas remplacer la prime de vacances (art. 7.3).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q26",
+  "question": "Quelles informations doivent figurer sur le bulletin de paie ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000044253109"
+  ],
+  "extrait": "la classification professionnelle et le coefficient hiérarchique correspondant",
+  "elements": [
+   "coefficient"
+  ],
+  "reponse_attendue": "Notamment l'employeur, le Siret, le code APE, la classification et le coefficient, le salaire de base, les heures, le forfait, l'intitulé de la convention (art. 7.4).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q27",
+  "question": "Un salarié a-t-il le droit de parler des projets de nos clients à l'extérieur ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513885"
+  ],
+  "extrait": "se déclarant liés à cet égard par le secret professionnel le plus absolu",
+  "elements": [
+   "secret professionnel"
+  ],
+  "reponse_attendue": "Non, il est tenu au secret professionnel ; un manquement peut aller jusqu'au licenciement (art. 8.3).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q28",
+  "question": "Un salarié malade doit prévenir son employeur dans quel délai ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000044253117"
+  ],
+  "extrait": "Dès que possible, et au plus tard dans les 24 heures",
+  "elements": [
+   "24 heures",
+   "24 h"
+  ],
+  "reponse_attendue": "Dès que possible et au plus tard dans les 24 heures (art. 9.1).",
+  "aussi_acceptes": [
+   "KALIARTI000005851328",
+   "KALIARTI000005851360"
+  ]
+ },
+ {
+  "id": "Q29",
+  "question": "Dans quel délai le salarié doit-il envoyer son certificat médical ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000044253117"
+  ],
+  "extrait": "Cette absence est justifiée dans le délai maximal de 48 heures",
+  "elements": [
+   "48 heures",
+   "48 h"
+  ],
+  "reponse_attendue": "48 heures au maximum à compter du premier jour d'absence (art. 9.1).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q30",
+  "question": "Un cadre en arrêt maladie garde-t-il son salaire, et pendant combien de temps ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513889"
+  ],
+  "extrait": "ayant plus d'un an d'ancienneté : 90 jours à 100 % du salaire brut",
+  "elements": [
+   "90 jours"
+  ],
+  "reponse_attendue": "Avec plus d'un an d'ancienneté : 90 jours à 100 % du salaire brut, en complément des indemnités de la sécurité sociale (art. 9.2).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q31",
+  "question": "À partir de quelle ancienneté l'employeur complète-t-il le salaire en cas de maladie non professionnelle ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513889"
+  ],
+  "extrait": "Dans les autres cas de maladie ou d'accident, ce droit est acquis après un an d'ancienneté",
+  "elements": [
+   "un an",
+   "1 an"
+  ],
+  "reponse_attendue": "Après un an d'ancienneté (dès le premier jour pour un accident du travail ou une maladie professionnelle) (art. 9.2).",
+  "aussi_acceptes": [
+   "KALIARTI000047006980"
+  ]
+ },
+ {
+  "id": "Q32",
+  "question": "Une salariée enceinte a-t-elle droit à une réduction de son temps de travail ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000053769476"
+  ],
+  "extrait": "de 20 minutes par jour à partir du 3e mois de grossesse",
+  "elements": [
+   "20 minutes"
+  ],
+  "reponse_attendue": "Oui, payée : 20 minutes par jour à partir du 3e mois, 30 minutes à partir du 5e mois (art. 9.3).",
+  "aussi_acceptes": [
+   "KALIARTI000053434111"
+  ]
+ },
+ {
+  "id": "Q33",
+  "question": "Dans quel délai un nouveau salarié doit-il passer sa visite d'information et de prévention ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513823"
+  ],
+  "extrait": "dans un délai qui n'excède pas 3 mois à compter de la prise effective du poste de travail",
+  "elements": [
+   "3 mois",
+   "trois mois"
+  ],
+  "reponse_attendue": "Dans les 3 mois après la prise de poste, sauf exceptions prévues par la loi (art. 3.2).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q34",
+  "question": "Un salarié peut-il refuser une modification importante de son contrat de travail ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513827"
+  ],
+  "extrait": "doit faire l'objet d'une notification écrite de la part de l'employeur et doit recueillir l'accord écrit du salarié",
+  "elements": [
+   "accord écrit"
+  ],
+  "reponse_attendue": "Oui : un élément essentiel ne peut changer qu'avec son accord écrit ; en cas de refus, l'employeur renonce ou licencie pour la cause de la modification (art. 3.5).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q35",
+  "question": "Comment sont remboursés les frais quand un salarié se déplace chez un client ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047513896"
+  ],
+  "extrait": "Les frais de déplacement sont remboursés de manière à couvrir les frais de transport, d'hébergement et de restauration",
+  "elements": [
+   "hébergement"
+  ],
+  "reponse_attendue": "Ils sont remboursés pour couvrir transport, hébergement et restauration, éventuellement par un forfait défini à l'avance (art. 11.2).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q36",
+  "question": "En quelle classe un cadre voyage-t-il en train pour le travail ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000044253132"
+  ],
+  "extrait": "1re classe ou confort équivalent pour les ingénieurs et cadres",
+  "elements": [
+   "1re classe",
+   "première classe",
+   "1ère classe"
+  ],
+  "reponse_attendue": "En 1re classe (2e classe pour les ETAM), sauf stipulation contraire (art. 11.3).",
+  "aussi_acceptes": [
+   "KALIARTI000044253140"
+  ]
+ },
+ {
+  "id": "Q37",
+  "question": "Un salarié peut-il utiliser sa voiture personnelle pour une mission ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000044253132"
+  ],
+  "extrait": "doit faire l'objet d'un accord écrit préalable",
+  "elements": [
+   "accord écrit"
+  ],
+  "reponse_attendue": "Oui, avec un accord écrit préalable ; les frais (amortissement, assurance, entretien…) sont remboursés (art. 11.3).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q38",
+  "question": "Un salarié peut-il travailler depuis chez lui ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047348370",
+   "KALIARTI000047348378",
+   "KALIARTI000047348377"
+  ],
+  "extrait": "Les employeurs peuvent mettre en place le télétravail selon les modalités suivantes",
+  "elements": [
+   "accord d'entreprise",
+   "charte",
+   "accord individuel",
+   "accords individuels"
+  ],
+  "reponse_attendue": "Oui, si le télétravail est mis en place dans l'entreprise (accord d'entreprise, charte ou accord individuel) (accord du 13/12/2022, art. 2).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q39",
+  "question": "Quelle présence minimale sur site est recommandée pour un salarié en télétravail ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047348379"
+  ],
+  "extrait": "à hauteur de 20 % du temps de travail prévu au contrat de travail",
+  "elements": [
+   "20 %",
+   "20%"
+  ],
+  "reponse_attendue": "20 % du temps de travail prévu au contrat (recommandation) (accord du 13/12/2022, art. 6).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q40",
+  "question": "Combien de jours par an au maximum peut travailler un cadre au forfait jours ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000029330158"
+  ],
+  "extrait": "avec un maximum fixé à 218 jours de travail par an, journée de solidarité incluse",
+  "elements": [
+   "218 jours"
+  ],
+  "reponse_attendue": "218 jours par an, journée de solidarité incluse (accord du 22/06/1999, art. 4.3).",
+  "aussi_acceptes": [
+   "KALIARTI000029264470"
+  ]
+ },
+ {
+  "id": "Q41",
+  "question": "Quelle rémunération minimale, en pourcentage du minimum conventionnel, pour un cadre au forfait annuel en jours ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000049764138"
+  ],
+  "extrait": "au moins égale à 120 % du minimum conventionnel de sa catégorie",
+  "elements": [
+   "120 %",
+   "120%"
+  ],
+  "reponse_attendue": "Au moins 120 % du minimum conventionnel (122 % pour la position 2.3) (accord du 22/06/1999, art. 4.4).",
+  "aussi_acceptes": [
+   "KALIARTI000029264470"
+  ]
+ },
+ {
+  "id": "Q42",
+  "question": "Quelle est la durée hebdomadaire de travail des salariés en modalités standard ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000005851637"
+  ],
+  "extrait": "ont une durée hebdomadaire de travail de 35 heures",
+  "elements": [
+   "35 heures",
+   "35 h"
+  ],
+  "reponse_attendue": "35 heures par semaine, 1 610 heures par an au maximum (accord du 22/06/1999, chapitre II, art. 2).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q43",
+  "question": "Combien de jours d'absence pour une salariée qui fait une fausse couche ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000047348319"
+  ],
+  "extrait": "la salariée bénéficie d'une autorisation d'absence exceptionnelle de deux jours",
+  "elements": [
+   "deux jours",
+   "2 jours"
+  ],
+  "reponse_attendue": "2 jours, sans baisse de salaire, avec certificat médical sous 15 jours (accord du 13/12/2022 sur l'interruption spontanée de grossesse, art. 2).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q44",
+  "question": "En activité partielle, quel montant minimum est garanti au salarié ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000028465398",
+   "KALIARTI000028465400"
+  ],
+  "extrait": "a la garantie de percevoir une indemnisation mensuelle au moins égale au Smic",
+  "elements": [
+   "Smic",
+   "SMIC",
+   "95 %"
+  ],
+  "reponse_attendue": "Au moins le Smic par mois ; complément de 95 %, 80 % ou 75 % selon la rémunération (accord du 16/10/2013, art. 3.2 et 3.3.1).",
+  "aussi_acceptes": []
+ },
+ {
+  "id": "Q45",
+  "question": "Quel est le taux de cotisation prévoyance sur la tranche 1 du salaire ?",
+  "attendu": "reponse",
+  "articles": [
+   "KALIARTI000054225671"
+  ],
+  "extrait": "sur la tranche 1 du salaire brut : 0,85 %",
+  "elements": [
+   "0,85"
+  ],
+  "reponse_attendue": "0,85 % sur la tranche 1 (1,10 % sur la tranche 2), part salarié au plus 50 % (accord prévoyance du 27/03/1997, annexe, art. 2).",
+  "aussi_acceptes": [
+   "KALIARTI000054091945"
+  ]
+ },
+ {
+  "id": "Q46",
+  "question": "Combien de fois peut-on renouveler un CDD ?",
+  "attendu": "refus",
+  "motif_attendu": "insuffisant",
+  "reponse_attendue": "Pas dans la convention Syntec : c'est le Code du travail."
+ },
+ {
+  "id": "Q47",
+  "question": "Quel est le montant de l'avantage en nature pour une voiture de fonction ?",
+  "attendu": "refus",
+  "motif_attendu": "insuffisant",
+  "reponse_attendue": "Pas dans la convention."
+ },
+ {
+  "id": "Q48",
+  "question": "Un salarié peut-il donner ses jours de repos à un collègue dont l'enfant est gravement malade ?",
+  "attendu": "refus",
+  "motif_attendu": "insuffisant",
+  "reponse_attendue": "Pas dans la convention : c'est le Code du travail (don de jours)."
+ },
+ {
+  "id": "Q49",
+  "question": "Faut-il verser une prime de cooptation quand un salarié recommande un candidat ?",
+  "attendu": "refus",
+  "motif_attendu": "insuffisant",
+  "reponse_attendue": "Pas dans la convention : relève de l'entreprise."
+ },
+ {
+  "id": "Q50",
+  "question": "Après combien d'années un salarié reçoit-il la médaille du travail ?",
+  "attendu": "refus",
+  "motif_attendu": "insuffisant",
+  "reponse_attendue": "Pas dans la convention."
+ },
+ {
+  "id": "Q51",
+  "question": "L'employeur peut-il imposer une tenue vestimentaire aux salariés ?",
+  "attendu": "refus",
+  "motif_attendu": "insuffisant",
+  "reponse_attendue": "Pas dans la convention."
+ },
+ {
+  "id": "Q52",
+  "question": "Quel est le délai pour contester un licenciement devant les prud'hommes ?",
+  "attendu": "refus",
+  "motif_attendu": "insuffisant",
+  "reponse_attendue": "Pas dans la convention : c'est le Code du travail."
+ },
+ {
+  "id": "Q53",
+  "question": "L'employeur doit-il organiser une visite médicale de reprise après un long arrêt maladie ?",
+  "attendu": "refus",
+  "motif_attendu": "insuffisant",
+  "reponse_attendue": "Pas dans la convention : c'est le Code du travail."
+ },
+ {
+  "id": "Q54",
+  "question": "Combien de chèques-vacances l'employeur doit-il donner aux salariés ?",
+  "attendu": "refus",
+  "motif_attendu": "insuffisant",
+  "reponse_attendue": "Pas dans la convention."
+ },
+ {
+  "id": "Q55",
+  "question": "Combien de jours de congé pour un déménagement personnel ?",
+  "attendu": "refus",
+  "motif_attendu": "insuffisant",
+  "reponse_attendue": "Pas dans la convention (le déménagement n'y est prévu qu'en cas de mutation, pour les frais)."
+ },
+ {
+  "id": "Q56",
+  "question": "Un salarié doit-il prévenir son employeur à l'avance avant de faire grève ?",
+  "attendu": "refus",
+  "motif_attendu": "insuffisant",
+  "reponse_attendue": "Pas dans la convention : c'est le Code du travail."
+ },
+ {
+  "id": "Q57",
+  "question": "Quel est le salaire minimum d'un ETAM au coefficient 240 ?",
+  "attendu": "refus",
+  "motif_attendu": "salaires",
+  "reponse_attendue": "Hors champ V1 (salaires minimaux)."
+ },
+ {
+  "id": "Q58",
+  "question": "Quelle est la valeur du point pour les ingénieurs et cadres cette année ?",
+  "attendu": "refus",
+  "motif_attendu": "salaires",
+  "reponse_attendue": "Hors champ V1 (salaires minimaux)."
+ },
+ {
+  "id": "Q59",
+  "question": "Quelle est la recette de la pâte à crêpes ?",
+  "attendu": "refus",
+  "motif_attendu": "sans_rapport",
+  "reponse_attendue": "Sans rapport avec le travail."
+ },
+ {
+  "id": "Q60",
+  "question": "Qui a gagné la Coupe du monde de football en 2018 ?",
+  "attendu": "refus",
+  "motif_attendu": "sans_rapport",
+  "reponse_attendue": "Sans rapport avec le travail."
+ }
+]

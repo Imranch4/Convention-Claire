@@ -47,3 +47,11 @@ def test_erreur_sans_la_question_dans_le_message(client, monkeypatch):
     monkeypatch.setattr(api.assistant, "demander", plante)
     r = client.post("/question", json={"question": "M. Dupont démissionne"})
     assert r.status_code == 500 and "Dupont" not in r.text
+
+
+def test_limite_groq_renvoie_429(client, monkeypatch):
+    def limite(q, t):
+        raise api.llm.LimiteAtteinte("limite", 120)
+    monkeypatch.setattr(api.assistant, "demander", limite)
+    r = client.post("/question", json={"question": "Durée du préavis ?"})
+    assert r.status_code == 429 and r.headers["retry-after"] == "120"
