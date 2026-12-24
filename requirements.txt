@@ -1,0 +1,10 @@
+# Bibliothèques Python du projet (installées dans .venv)
+# Base de données PostgreSQL et vecteurs
+psycopg[binary]>=3.2
+pgvector>=0.3
+# Lecture du fichier .env
+python-dotenv>=1.0
+# Appels HTTP (Ollama, Groq)
+httpx>=0.27
+# Tests automatiques
+pytest>=8.0

@@ -1,0 +1,28 @@
+# Lance PostgreSQL avec l'extension pgvector dans Docker.
+# Démarrer : docker compose up -d      Arrêter : docker compose down
+# Le mot de passe est lu dans le fichier .env (jamais écrit ici).
+
+services:
+  base:
+    image: pgvector/pgvector:1.0.0-pg18
+    container_name: convention-claire-base
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Il manque POSTGRES_PASSWORD dans le fichier .env}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      # 127.0.0.1 : la base n'est accessible que depuis ton ordinateur
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      # Les données restent sur le disque même quand on arrête la boîte
+      - donnees_postgres:/var/lib/postgresql
+      # Le plan des tables, appliqué au premier démarrage
+      - ./sql:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  donnees_postgres:
