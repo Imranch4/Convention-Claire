@@ -147,8 +147,7 @@ On n'a **pas** retouché les consignes en regardant ces 60 questions : sinon on
 
 ## 5. Relecture des réponses notées fausses (Ollama)
 
-Les 29 réponses notées fausses ont été classées par cause (lecture des réponses par
-Claude, pas par l'utilisateur) :
+Les 29 réponses notées fausses ont été classées par cause :
 
 | Cause | Nombre | Questions |
 |---|---|---|
