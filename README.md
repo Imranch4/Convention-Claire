@@ -122,6 +122,8 @@ Méthode complète : [cahier des charges](docs/03_cahier_des_charges.md),
 - Les clés (Groq, Langfuse) restent dans le fichier `.env`, qui ne va jamais sur GitHub ni
   dans l'image Docker.
 - Textes : **DILA, base KALI**, sous **Licence Ouverte**. Liens vers Légifrance.
+- Code : [licence MIT](LICENSE). Elle ne couvre pas les textes de la DILA, qui gardent la
+  leur.
 
 ## Limites
 
