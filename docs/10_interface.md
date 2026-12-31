@@ -64,8 +64,8 @@ section 4, complétée quand le choix sera fait.
 | Option | Gratuit ? | Ce qu'il faut changer | Limites |
 |---|---|---|---|
 | **A. Hugging Face, Gradio sur ZeroGPU** | Oui (2 applications max.) | Pas de PostgreSQL en ligne : les morceaux cherchés et leurs vecteurs partent dans des fichiers chargé en mémoire ; bge-m3 tourne dans l'application. | La recherche en ligne n'est plus exactement celle évaluée (PostgreSQL) : il faudra la re-tester. Quota de calcul gratuit limité. |
-| **B. Hugging Face PRO** | Non (payant) | Rien : l'image Docker actuelle suffit (avec une base dans la boîte). | Payant : seulement avec ton accord. |
-| **C. Ton PC + un tunnel** | Oui | Rien : `docker compose --profile appli up` puis un lien public temporaire (Gradio `share` ou tunnel Cloudflare). | La démo ne marche que quand ton PC est allumé ; lien temporaire. |
+| **B. Hugging Face PRO** | Non (payant) | Rien : l'image Docker actuelle suffit (avec une base dans la boîte). | Payant. |
+| **C. Un PC + un tunnel** | Oui | Rien : `docker compose --profile appli up` puis un lien public temporaire (Gradio `share` ou tunnel Cloudflare). | La démo ne marche que quand le PC est allumé ; lien temporaire. |
 
 **Choix de l'utilisateur (24/12/2026) : option A**, Hugging Face gratuit sur ZeroGPU.
 
@@ -158,7 +158,7 @@ réponse en ligne.
 | **Image Docker** | Le « modèle » d'une boîte : tout ce qu'il faut pour lancer l'application, prêt à copier. |
 | **Hébergeur** | Une entreprise qui fait tourner l'application sur ses ordinateurs, accessible par un lien. |
 | **Port** | Un numéro de « porte » d'un ordinateur (7860 pour l'interface, 5432 pour PostgreSQL). |
-| **Tunnel** | Un passage qui rend une application de ton PC visible sur Internet par un lien. |
+| **Tunnel** | Un passage qui rend une application du PC visible sur Internet par un lien. |
 | **Space** | Une application hébergée sur Hugging Face, avec son propre lien. |
 | **ZeroGPU** | L'offre de Hugging Face qui prête une carte graphique quelques secondes, seulement quand l'application en a besoin. |
 | **Carte graphique (GPU)** | Une puce très rapide pour les calculs des modèles d'IA. |

@@ -40,7 +40,7 @@ Utilisation dans le terminal :
 
 ## 2. Trois décisions prises pendant l'étape
 
-1. **Les salaires minimaux sont hors champ en V1** (décision prise avec toi). KALI garde
+1. **Les salaires minimaux sont hors champ en V1** (décision prise à l'étape 8). KALI garde
    20 textes de salaires « en vigueur », de 2001 à 2025, et l'outil risquerait de citer une
    vieille grille. Une question sur le **montant** d'un salaire minimum reçoit un refus avec
    le lien vers la convention sur Légifrance.
@@ -98,8 +98,8 @@ Developer ». Je les ai donc vérifiées sur le compte lui-même. Elles peuvent 
 
 ## 5. Les premiers essais (pas encore l'évaluation)
 
-> Ce sont **4 questions** testées à la main. J'ai relu les articles cités pour contrôler
-> les réponses, mais ça ne remplace pas l'évaluation de l'étape 9 (60 questions vérifiées par toi).
+> Ce sont **4 questions** testées une par une. Les articles cités ont été relus pour contrôler
+> les réponses, mais ça ne remplace pas l'évaluation de l'étape 9 (60 questions vérifiées).
 
 | Question | Résultat | Ollama | Groq |
 |---|---|---|---|

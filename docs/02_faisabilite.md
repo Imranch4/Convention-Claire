@@ -111,7 +111,7 @@ Chaque article a un identifiant (ex. `KALIARTI000047513810`). Le lien prévu est
 `https://www.legifrance.gouv.fr/conv_coll/id/KALIARTI000047513810`
 
 Légifrance bloque les programmes (réponse 403, « accès refusé »), donc le lien
-a été **vérifié à la main dans un navigateur le 23/12/2026** : il affiche bien
+a été **vérifié dans un navigateur le 23/12/2026** : il affiche bien
 l'article 7 « Conditions d'adhésion à l'avenant », en vigueur étendu.
 
 ## 7. Conclusion

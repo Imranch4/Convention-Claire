@@ -69,7 +69,7 @@ Chaque besoin a une priorité :
 | N° | Besoin | Priorité |
 |---|---|---|
 | E1 | **60 questions de test**, dont **15 sans réponse** dans la convention. | Indispensable |
-| E2 | Pour chaque question, la réponse attendue et l'article attendu sont **vérifiés par toi** sur le texte. | Indispensable |
+| E2 | Pour chaque question, la réponse attendue et l'article attendu sont **vérifiés** sur le texte. | Indispensable |
 | E3 | On mesure : bons articles trouvés, réponses fidèles au texte, bons refus, temps de réponse, coût. | Indispensable |
 | E4 | On compare les 3 types de recherche (mots-clés, sens, hybride). | Indispensable |
 
@@ -85,7 +85,7 @@ Chaque besoin a une priorité :
 - **Pas de conseil personnalisé** sur la situation d'un salarié.
 - **Pas de comptes utilisateurs** ni d'historique des questions.
 - **Pas d'anciennes versions** des articles : seulement ce qui est en vigueur aujourd'hui.
-- **Aucun service payant** sans ton accord.
+- **Aucun service payant**.
 
 ## 3. Les objectifs à atteindre
 
@@ -105,13 +105,13 @@ après les premières mesures de l'étape 9, en expliquant pourquoi.
 
 - Les outils imposés : Python, PostgreSQL + pgvector, LangGraph, FastAPI, Gradio,
   Docker, Langfuse, GitHub Actions.
-- Le modèle d'IA est choisi **par toi** à l'étape 4, entre une solution gratuite en
+- Le modèle d'IA est choisi à l'étape 4, entre une solution gratuite en
   ligne et une solution locale avec Ollama.
 - Aucune clé ni aucun mot de passe dans le code : tout est dans le fichier `.env`.
 
 ## 5. Ce qu'il reste à vérifier
 
-- ~~Le format du lien Légifrance~~ : **vérifié** à la main le 23/12/2026
+- ~~Le format du lien Légifrance~~ : **vérifié** dans un navigateur le 23/12/2026
   (`https://www.legifrance.gouv.fr/conv_coll/id/<identifiant>`).
 - **La démo en ligne avec Ollama** : un modèle local ne tourne pas sur un hébergement
   gratuit classique. Ce point pèsera dans le choix du modèle à l'étape 4.

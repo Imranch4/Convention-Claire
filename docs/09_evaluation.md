@@ -70,7 +70,7 @@ Les 45 questions avec réponse, posées **telles quelles** (sans la reformulatio
   trouve pas l'article (13 questions), la fusion fait passer devant lui des articles trouvés
   par les deux recherches, même moins pertinents. Quand les deux le trouvent, l'hybride est
   devant (9 questions).
-- À l'étape 7, sur 9 questions jugées par moi, l'hybride semblait le meilleur. Avec
+- À l'étape 7, sur 9 questions jugées d'après les titres, l'hybride semblait le meilleur. Avec
   45 questions vérifiées, ce n'est plus vrai : **un petit essai peut tromper**.
 
 Le temps de la recherche par le sens vient surtout du calcul du vecteur de la question par

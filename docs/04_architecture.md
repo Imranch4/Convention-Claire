@@ -65,15 +65,15 @@ article reçoit des points selon sa place dans chaque liste.
 | **Google Gemini** (offre gratuite) | Les conditions disent : seuls les services **payants** peuvent être utilisés pour des applications ouvertes à des utilisateurs de l'Espace économique européen, de la Suisse ou du Royaume-Uni. Elles disent aussi de ne pas envoyer d'informations personnelles aux services gratuits. | ❌ Non : la démo vise des utilisatrices en France. |
 | **Mistral** (offre gratuite) | La page des limites dit que le mode gratuit ne comprend **aucun usage de l'API** : les appels échouent tant qu'on ne paie pas. | ❌ Non : payant. |
 | **Groq** (offre gratuite) | Il existe une offre gratuite (« Free Plan »). Par défaut, Groq **ne garde pas** les questions ni les réponses. Les serveurs sont **aux États-Unis**. Le tableau lisible sur la page est celui de l'offre « Developer » : par exemple, pour `openai/gpt-oss-120b`, 10 requêtes par minute et **100 requêtes par jour**. Les limites exactes de l'offre gratuite s'affichent dans ton compte. | ✅ Oui, avec des limites à vérifier dans ton compte. |
-| **Ollama** (local) | Gratuit, tout reste sur ton ordinateur, aucune limite d'usage. | ✅ Oui. |
+| **Ollama** (local) | Gratuit, tout reste sur l'ordinateur, aucune limite d'usage. | ✅ Oui. |
 
 Je n'ai trouvé sur les pages de Groq **aucune phrase claire** qui dit si les
 questions envoyées servent à entraîner leurs modèles. Je ne peux donc pas
 l'affirmer dans un sens ou dans l'autre.
 
-### Ce qui a été mesuré sur ton ordinateur
+### Ce qui a été mesuré sur le PC du projet
 
-Ton PC : 16 Go de mémoire, processeur Intel i5-13420H, **pas de carte
+Le PC : 16 Go de mémoire, processeur Intel i5-13420H, **pas de carte
 graphique dédiée** (le modèle tourne donc sur le processeur, plus lentement).
 
 Test fait avec 4 vrais articles Syntec (570 jetons à lire) et une réponse de
@@ -95,15 +95,15 @@ donc **plus long** que ce test. Il sera mesuré à l'étape 9.
 | | A. Groq (en ligne) | B. Ollama (local) | C. Les deux (un réglage dans `.env`) |
 |---|---|---|---|
 | Coût | 0 € | 0 € | 0 € |
-| Vitesse | pas encore mesurée | lent sur ton PC (mesuré) | les deux, comparés à l'étape 9 |
+| Vitesse | pas encore mesurée | lent sur ce PC (mesuré) | les deux, comparés à l'étape 9 |
 | Qualité attendue | grands modèles (ex. 120 milliards de paramètres) | petits modèles (1,5 à 7 milliards) | comparée à l'étape 9 |
-| Vie privée | la question part aux États-Unis (masquée) | rien ne sort de ton PC | selon le réglage |
+| Vie privée | la question part aux États-Unis (masquée) | rien ne sort du PC | selon le réglage |
 | Limites | environ 100 requêtes par jour à vérifier : l'évaluation (60 questions × 2 appels) prendra 2 jours | aucune | — |
 | Démo en ligne | possible | impossible sur un hébergement gratuit | Groq pour la démo |
-| Ce que tu dois faire | créer un compte Groq et mettre la clé dans `.env` | rien | les deux |
+| Ce qu'il faut faire | créer un compte Groq et mettre la clé dans `.env` | rien | les deux |
 
 Dans tous les cas, les **vecteurs** sont calculés en local avec bge-m3 : les
-textes de la convention ne quittent pas ton PC pour cette partie.
+textes de la convention ne quittent pas le PC pour cette partie.
 
 ### Décision (choisie le 23/12/2026)
 
