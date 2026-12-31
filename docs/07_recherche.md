@@ -30,8 +30,8 @@ Utilisation :
 
 Script : [src/essai_recherche.py](../src/essai_recherche.py).
 
-> ⚠️ Ce n'est **pas** l'évaluation. Les « bons articles » ci-dessous sont **mon
-> jugement en lisant les titres**, pas des réponses vérifiées par toi. Sur
+> ⚠️ Ce n'est **pas** l'évaluation. Les « bons articles » ci-dessous sont **un
+> jugement rapide, fait en lisant les titres**, pas des réponses vérifiées. Sur
 > 9 questions, les écarts ne prouvent rien. L'évaluation sérieuse (60 questions
 > vérifiées) est à l'étape 9.
 
@@ -71,7 +71,7 @@ erreurs de chaque recherche seule (questions 1, 5, 8, 9).
    pas abrogées, mais les plus récentes les remplacent dans les faits. L'outil
    risque de citer une grille de 2011. Pistes : afficher la date du texte et
    toujours prévenir, ou ne répondre qu'avec le texte de salaires le plus récent,
-   ou mettre les salaires hors du champ de la V1. **Décision à prendre avec toi à
+   ou mettre les salaires hors du champ de la V1. **Décision à prendre à
    l'étape 8.**
 
 ## 4. Les tests
