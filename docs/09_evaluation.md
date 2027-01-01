@@ -119,7 +119,27 @@ puis Ollama sur les 60.
 
 9 questions, c'est **trop peu pour conclure** : un écart de 2 questions peut venir du hasard.
 Ce qu'on peut dire : sur ces 9 questions, Groq fait au moins aussi bien qu'Ollama, et
-25 fois plus vite.
+environ 24 fois plus vite.
+
+### 4.3 Groq sur les 60 questions, avec la recherche de la démo en ligne
+
+Règle écrite le 1er janvier 2027, avant la première réponse :
+
+- **Les 60 questions sont posées une seule fois**, y compris les 9 déjà faites avec l'autre
+  recherche. Le résultat porte ainsi sur une seule version : celle de la démo en ligne.
+- **Rien ne change pendant l'essai :** mêmes consignes, même modèle (`openai/gpt-oss-120b`),
+  mêmes règles de jugement, même base du 23 décembre 2026.
+- **Une question est recommencée seulement** si le quota est vide ou si le service est en
+  panne, jamais parce que la réponse est mauvaise. Les pannes sont comptées.
+- **Tous les résultats sont publiés**, bons ou mauvais. L'essai des 9 questions reste ci-dessus.
+
+Le quota gratuit étale l'essai sur environ deux jours :
+
+```powershell
+ollama serve                                   # seulement pour transformer la question en vecteur
+$env:CONVENTION_DONNEES = "deploiement\donnees"
+.venv\Scripts\python.exe src\evaluer.py assistant --fournisseur groq --attendre
+```
 
 ### 4.3 Ce que ça montre
 
