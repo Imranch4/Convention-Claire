@@ -92,3 +92,44 @@ def test_limite_du_jour_groq_arrete_sans_attendre(monkeypatch):
     with pytest.raises(llm.LimiteAtteinte) as erreur:
         llm._groq([], "modele", False)
     assert erreur.value.attente_s == 3600
+
+
+# ------------------------------------------------------------------
+# L'attente quand le quota est vide
+# ------------------------------------------------------------------
+
+def suite(*evenements):
+    """Un faux assistant qui lève ou renvoie les événements, dans l'ordre."""
+    reste = list(evenements)
+
+    def demander(question, type_recherche):
+        e = reste.pop(0)
+        if isinstance(e, Exception):
+            raise e
+        return e
+    return demander
+
+
+def test_attend_le_quota_puis_recommence():
+    pauses = []
+    demander = suite(llm.LimiteAtteinte("jour", 800), llm.LimiteAtteinte("minute", 20), {"reponse": "ok"})
+    assert evaluer.demander_avec_attente(demander, "q", True, pauses.append) == ({"reponse": "ok"}, 0)
+    assert pauses == [evaluer.ATTENTE_JOUR_S, evaluer.ATTENTE_MINUTE_S]
+
+
+def test_sans_l_option_la_limite_arrete_le_programme():
+    with pytest.raises(llm.LimiteAtteinte):
+        evaluer.demander_avec_attente(suite(llm.LimiteAtteinte("jour", 800)), "q", False, pytest.fail)
+
+
+def test_une_panne_du_reseau_est_comptee_puis_abandonnee():
+    demander = suite(httpx.ConnectError("coupé"), {"reponse": "ok"})
+    assert evaluer.demander_avec_attente(demander, "q", True, lambda s: None) == ({"reponse": "ok"}, 1)
+    with pytest.raises(httpx.ConnectError):
+        evaluer.demander_avec_attente(suite(*[httpx.ConnectError("coupé")] * 9), "q", True, lambda s: None)
+
+
+def test_une_cle_refusee_n_est_pas_reessayee():
+    refus = httpx.HTTPStatusError("clé", request=httpx.Request("POST", "http://x"), response=httpx.Response(401))
+    with pytest.raises(httpx.HTTPStatusError):
+        evaluer.demander_avec_attente(suite(refus), "q", True, pytest.fail)

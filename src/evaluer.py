@@ -10,7 +10,10 @@ Trois parties :
   assistant  : l'assistant complet, question par question, avec le modèle choisi
                (--fournisseur ollama ou groq). Les résultats sont écrits après CHAQUE
                question : si on arrête (ou si Groq atteint sa limite du jour), on relance
-               la même commande et elle reprend où elle s'était arrêtée.
+               la même commande et elle reprend où elle s'était arrêtée. Avec --attendre,
+               le programme patiente tout seul quand la limite du jour est atteinte.
+               Si CONVENTION_DONNEES est réglé, c'est la recherche de la démo en ligne qui
+               est testée (sans base), et les résultats vont dans un autre fichier.
 
   rapport    : rassemble les résultats dans evaluation/resultats/rapport.md.
 
@@ -20,7 +23,7 @@ Seules les questions cochées dans evaluation/verification.md sont évaluées
 Utilisation :
     .venv\\Scripts\\python.exe src\\evaluer.py recherche
     .venv\\Scripts\\python.exe src\\evaluer.py assistant --fournisseur ollama
-    .venv\\Scripts\\python.exe src\\evaluer.py assistant --fournisseur groq
+    .venv\\Scripts\\python.exe src\\evaluer.py assistant --fournisseur groq --attendre
     .venv\\Scripts\\python.exe src\\evaluer.py rapport
 """
 
@@ -37,6 +40,8 @@ import time
 from datetime import datetime
 from pathlib import Path
 
+import httpx
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -46,6 +51,9 @@ VERIFICATION = DOSSIER / "verification.md"
 RESULTATS = DOSSIER / "resultats"
 NB_TOP = 5            # le bon article doit être dans les 5 premiers résultats
 PAUSE_GROQ_S = 40     # pause entre deux questions : limite Groq de 8 000 jetons par minute
+ATTENTE_JOUR_S = 45 * 60    # limite du jour : Groq rend une demande toutes les 864 s, une question en utilise 3
+ATTENTE_MINUTE_S = 2 * 60   # limite par minute, ou panne passagère du réseau
+PANNES_MAX = 5              # au-delà, ce n'est plus une panne passagère : le programme s'arrête
 
 
 # ------------------------------------------------------------------
@@ -168,13 +176,38 @@ def juger(q: dict, r: dict) -> dict:
     return jugement
 
 
-def evaluer_assistant(questions: list[dict], fournisseur: str, non_verifiees: bool) -> None:
+def demander_avec_attente(demander, question: str, attendre: bool, dormir=time.sleep) -> tuple[dict, int]:
+    """Pose la question. Avec `attendre`, patiente et recommence si la limite de Groq est atteinte ou si
+    le réseau est coupé. Renvoie la réponse et le nombre de pannes (les attentes de quota n'en sont pas)."""
+    import llm
+
+    pannes = 0
+    while True:
+        try:
+            return demander(question, "hybride"), pannes
+        except llm.LimiteAtteinte as e:
+            if not attendre:
+                raise
+            pause = ATTENTE_JOUR_S if e.attente_s > llm.ATTENTE_MAX_S else ATTENTE_MINUTE_S
+            print(f"⏸️ {datetime.now():%d/%m %H:%M} Quota Groq vide, reprise dans {pause // 60} min.", flush=True)
+        except httpx.HTTPError as e:
+            code = e.response.status_code if isinstance(e, httpx.HTTPStatusError) else None
+            if not attendre or code in (401, 403) or pannes == PANNES_MAX:
+                raise
+            pannes, pause = pannes + 1, ATTENTE_MINUTE_S
+            print(f"⚠️ {datetime.now():%d/%m %H:%M} {type(e).__name__} ({code or 'réseau'}), essai {pannes}.", flush=True)
+        dormir(pause)
+
+
+def evaluer_assistant(questions: list[dict], fournisseur: str, non_verifiees: bool, attendre: bool = False) -> None:
     os.environ["LLM_FOURNISSEUR"] = fournisseur  # avant d'importer assistant / llm
     import assistant
     import llm
+    import recherche_memoire
 
     nom, modele = llm.fournisseur_actif()
-    chemin = RESULTATS / f"assistant_{nom}_v{assistant.VERSION}.json"
+    en_ligne = recherche_memoire.actif()  # recherche de la démo en ligne : résultats dans un autre fichier
+    chemin = RESULTATS / f"assistant_{nom}_v{assistant.VERSION}{'_en_ligne' if en_ligne else ''}.json"
     if chemin.exists():
         sortie = json.loads(chemin.read_text(encoding="utf-8"))
         if sortie["essai"]["questions_verifiees"] != (not non_verifiees):
@@ -182,7 +215,9 @@ def evaluer_assistant(questions: list[dict], fournisseur: str, non_verifiees: bo
                              "supprime-le pour recommencer.")
     else:
         sortie = {"essai": {**informations_essai(non_verifiees), "fournisseur": nom, "modele": modele,
-                            "version": assistant.VERSION},
+                            "version": assistant.VERSION,
+                            **({"note": "Recherche de la démo en ligne : fichiers en mémoire, mots-clés classés par BM25."}
+                               if en_ligne else {})},
                   "questions": {}}
     faites = sortie["questions"]
     a_faire = [q for q in questions if q["id"] not in faites]
@@ -192,7 +227,7 @@ def evaluer_assistant(questions: list[dict], fournisseur: str, non_verifiees: bo
         if nom == "groq" and i > 0:
             time.sleep(PAUSE_GROQ_S)
         try:
-            r = assistant.demander(q["question"], "hybride")
+            r, pannes = demander_avec_attente(assistant.demander, q["question"], attendre)
         except llm.LimiteAtteinte as e:
             print(f"⏸️ {e} Résultats gardés : relance la même commande plus tard pour continuer.")
             break
@@ -202,13 +237,14 @@ def evaluer_assistant(questions: list[dict], fournisseur: str, non_verifiees: bo
             "articles_trouves": r["articles_trouves"][:NB_TOP], "articles_cites": r["articles_cites"],
             "duree_s": r["duree_s"], "jetons_entree": r["jetons_entree"], "jetons_sortie": r["jetons_sortie"],
             "nb_appels_modele": sum(1 for e in r["etapes"] if e["jetons_entree"] or e["jetons_sortie"]),
+            **({"pannes": pannes} if pannes else {}),
             "jugement": juger(q, r),
         }
         ecrire_json(chemin, sortie)
         j = faites[q["id"]]["jugement"]
         etat = ("refus ✅" if j.get("bon_refus") else "refus ❌") if q["attendu"] == "refus" else \
                ("juste ✅" if j["juste"] else "à revoir ❌")
-        print(f"{q['id']} {etat} ({r['duree_s']} s)")
+        print(f"{q['id']} {etat} ({r['duree_s']} s)", flush=True)
     print(f"Écrit : {chemin.relative_to(RACINE)} ({len(faites)}/{len(questions)} questions)")
 
 
@@ -294,6 +330,7 @@ def main() -> None:
     p.add_argument("partie", choices=["recherche", "assistant", "rapport"])
     p.add_argument("--fournisseur", choices=["ollama", "groq"], default="ollama")
     p.add_argument("--non-verifiees", action="store_true", help="essai avant la vérification des questions")
+    p.add_argument("--attendre", action="store_true", help="patienter quand la limite de Groq est atteinte")
     p.add_argument("--max", type=int, default=None, help="n'évaluer que les N premières questions (essai)")
     a = p.parse_args()
     if a.partie == "rapport":
@@ -302,7 +339,7 @@ def main() -> None:
     if a.partie == "recherche":
         evaluer_recherche(questions, a.non_verifiees)
     else:
-        evaluer_assistant(questions, a.fournisseur, a.non_verifiees)
+        evaluer_assistant(questions, a.fournisseur, a.non_verifiees, a.attendre)
 
 
 if __name__ == "__main__":
