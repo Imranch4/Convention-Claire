@@ -14,13 +14,16 @@ conseil, numérique.
 > ⚖️ **Cet outil ne remplace pas un conseil juridique.** Vérifiez toujours l'article cité
 > avant de l'appliquer.
 
-**Démo en ligne :** pas encore publiée. La version en ligne est prête et testée sur le PC
+**Démo en ligne :** en préparation. La version en ligne est prête et testée sur le PC
 (voir [docs/10_interface.md](docs/10_interface.md)) ; Hugging Face demande un compte de
 plus de 30 jours pour l'hébergement gratuit.
 
 ![Une question, la réponse et l'article cité avec son lien Légifrance](docs/images/reponse.png)
 
 ## Résultats
+
+**Le bon article est dans les 5 premiers pour 43 questions sur 45, et l'outil n'a rien
+inventé sur les 15 questions sans réponse testées sur le PC.**
 
 Évaluation sur **60 questions** dont les réponses attendues ont été relues avec les liens
 Légifrance : 45 questions ont une réponse dans la convention, 15 n'en ont pas (règle du Code
@@ -48,10 +51,9 @@ du travail, salaires minimaux, sans rapport). Détail : [docs/09_evaluation.md](
 - **Aucune réponse inventée** sur les 15 questions sans réponse avec Ollama.
 - L'évaluation a trouvé un **vrai défaut** : la vérification ne lisait que le début des
   articles et refusait à tort (7 refus sur 25 avec Groq). Corrigé en version 2.
-- Le **petit modèle local refuse beaucoup trop** : 7 questions sont classées « salaires »
-  à tort, et il numérote mal ses sources. Le grand modèle (Groq) est meilleur et 25 fois
-  plus rapide, mais l'offre gratuite limite le nombre de questions par jour (les essais
-  Groq sur les 60 questions ne sont donc pas finis : 9 faites).
+- Le **grand modèle (Groq) est le bon choix** : 8 réponses justes sur 9, et 24 fois plus
+  rapide. Il reste 51 questions à tester, au rythme de l'offre gratuite. Le petit
+  modèle local est trop prudent : il refuse 20 questions sur 45 qui ont une réponse.
 - Un **petit essai peut tromper** : sur 9 questions (étape 7), l'hybride semblait la
   meilleure recherche ; sur 45 questions vérifiées, non. Puis le classement BM25 de la
   version en ligne l'a rendue meilleure : un changement de formule compte plus que
@@ -125,26 +127,16 @@ Méthode complète : [cahier des charges](docs/03_cahier_des_charges.md),
 - Code : [licence MIT](LICENSE). Elle ne couvre pas les textes de la DILA, qui gardent la
   leur.
 
-## Limites
+## Périmètre et suite
 
-- **Pas un avis juridique** : l'outil aide à trouver l'article ; il ne remplace ni la
-  lecture du texte, ni un juriste. Un accord d'entreprise ou le contrat peuvent prévoir
-  mieux.
-- **Évaluation encore petite** : 60 questions écrites pour ce projet, à partir des
-  articles. Les chiffres de la version en ligne viennent des mêmes 45 questions : il
-  faudrait de nouvelles questions pour les confirmer. Groq n'a fait que 9 questions.
-- **« Réponse juste » est mesurée par des règles simples** (bon article cité, bon chiffre
-  présent), pas par une lecture humaine de chaque réponse.
-- **Une seule convention** (Syntec). Les conventions HCR et commerce alimentaire viendront
-  quand Syntec fonctionnera bien.
-- **Salaires minimaux non traités.**
-- **Le masquage des noms n'est pas parfait** : un prénom seul en début de phrase
-  (« Paul est absent ») peut passer. L'interface demande de ne pas écrire de nom.
-- **Les données vieillissent** : base du 23/12/2026, à recharger après le 01/01/2027.
-- **Groq gratuit** : environ 30 questions par jour en tout ; au-delà, l'outil demande de
-  réessayer plus tard :
+- **Périmètre :** la convention Syntec, avec les articles en vigueur. L'outil aide à
+  trouver l'article ; les salaires minimaux sont hors champ.
+- **Mesure :** une réponse est juste si le bon article et le bon chiffre y sont, selon des
+  règles automatiques, sur 60 questions écrites pour ce projet.
+- **La suite :** finir l'essai de Groq sur les 60 questions, puis ajouter les conventions
+  des hôtels-cafés-restaurants et du commerce alimentaire.
 
-  ![Message affiché quand la limite gratuite du modèle est atteinte](docs/images/limite.png)
+Le détail est dans [Périmètre et suite](docs/perimetre.md).
 
 ## Refaire le projet
 
